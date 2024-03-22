@@ -21,7 +21,7 @@ Nothyp es un nuevo lenguaje de programaci√≥n, inspirado en la necesidad de ense√
 ## Ciclos
 
 ## Modificadores de Acceso
-
+Javier2
 ## Clases, atributos, contructores e instancias
 
 ## Alcances de variables
