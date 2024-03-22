@@ -26,7 +26,7 @@ Javier2
 
 ## Alcances de variables
 
-Alcance de variables
+# Alcance de variables
 
 El alcance de una variable se refiere a la parte del código en la que esa variable es visible y accesible.
 
