@@ -24,6 +24,36 @@ Nothyp es un nuevo lenguaje de programación, inspirado en la necesidad de ense�
 Javier2
 ## Clases, atributos, contructores e instancias
 
+* Clases
+
+Class = Automata
+
+Para declarar una clase, se utiliza la palabra reservada Automata.
+
+* Sub clases
+
+Extends = compilador
+
+La palabra clave compilador es usada en declaraciones de clase o expresiones de clase para crear una clase hija.
+
+* Atributos
+
+var = ram
+
+Los atributos de un objeto se refieren a las variables que están asociadas a ese objeto y que pueden ser accesibles a través de la notación de punto.
+
+* Constructores 
+
+Constructor = software 
+
+Sólo puede haber un método especial con el nombre de "software" en una clase.
+ 
+Instancia
+
+Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave DVI
+
+new = DVI
+
 ## Alcances de variables
 
 El alcance de una variable se refiere a la parte del código en la que esa variable es visible y accesible.
@@ -41,7 +71,7 @@ var = ram
 * Variables de Función
 
 Las variables declaradas con ram dentro de una función tienen alcance de función, lo que significa que solo son accesibles dentro de esa función.
-Var = ram
+var = ram
 
 
 ## Métodos, parametros
