@@ -48,7 +48,7 @@ Constructor = software
 
 Sólo puede haber un método especial con el nombre de "software" en una clase.
  
-Instancia
+* Instancia
 
 Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave DVI
 
