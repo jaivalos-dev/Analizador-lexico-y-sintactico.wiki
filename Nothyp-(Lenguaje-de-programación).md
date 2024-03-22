@@ -29,14 +29,17 @@ Javier2
 ## Métodos, parametros
 
 * Métodos 
+
 La palabra clave servidor define al método para una clase
 Function = servidor
 
 * Método estático
+
 La palabra clave teclado define un método estático para una clase.
 Static = teclado
 
 * Parámetros
+
 Los parámetros son los nombres que aparecen en la definición de una función.
 Nombre = modem
 
