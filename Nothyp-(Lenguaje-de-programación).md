@@ -6,7 +6,7 @@ Nothyp es un nuevo lenguaje de programación, inspirado en la necesidad de ense�
 
 ## Declaración de Variables
 
-## Palabras claves
+## Palabras claves### ## 
 
 ## Tipos de Datos
 
