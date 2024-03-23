@@ -111,23 +111,14 @@ Al igual que en diferentes lenguajes, las enumeraciones sirven para representar 
 Para definir una enumeración en este lenguaje de programación, debe utilizar el módulo "puerto", como en el siguiente ejemplo:
 
 Puerto <Elemento>[
-
 Fuego != 1_
-
 Agua != 2_
-
 Tierra != 3_
-
 ]
-
 % Imprimiría “Fuego” %
-
 pantalla|Elemento.1|_ 
-
 % Imprimiría “1” %
-
 pantalla|Elemento.1.Vale|_ 
-
 
 ## Bloques de código
 
