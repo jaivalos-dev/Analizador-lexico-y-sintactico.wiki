@@ -110,15 +110,25 @@ Como puedes ver en el ejemplo anterior, cada línea de código debe terminar con
 Al igual que en diferentes lenguajes, las enumeraciones sirven para representar un grupo de constantes en el lenguaje de programación. 
 Para definir una enumeración en este lenguaje de programación, debe utilizar el módulo "puerto", como en el siguiente ejemplo:
 
+
 Puerto <Elemento>[
+
 Fuego != 1_
+
 Agua != 2_
+
 Tierra != 3_
+
 ]
+
 % Imprimiría “Fuego” %
+
 pantalla|Elemento.1|_ 
+
 % Imprimiría “1” %
+
 pantalla|Elemento.1.Vale|_ 
+
 
 ## Bloques de código
 
@@ -129,7 +139,12 @@ Cada parte del código que está dentro de los corchetes inicial y final está d
 
 A modo de ejemplo, así es como declaramos un "while" en Nothyp:
 
+
 hdmi contador <-!= 5 ejecutar[
+
 	pantalla|’ Total de la suma: ’|; total_
+
 	contador != contador ? 1
+
 ]
+
