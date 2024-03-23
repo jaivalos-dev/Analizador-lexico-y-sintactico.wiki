@@ -99,6 +99,38 @@ Nombre = modem
 
 ## Impresión de información a consola o a una ventana emergente
 
+Imprimir 'Hello World' en Nothyp es realmente muy sencillo, como en idiomas similares para principiantes. Para imprimir algo en la consola solo necesitas usar la función "pantalla".
+
+pantalla|’ Hola Mundo’|_
+
+Como puedes ver en el ejemplo anterior, cada línea de código debe terminar con un guión bajo "_", y cada vez que quieras imprimir algo en la consola o en una ventana emergente, debe estar dentro de barras verticales, "|", para determinar la longitud de la frase o texto que quieres imprimir.
+
 ## Enumeraciones
 
+Al igual que en diferentes lenguajes, las enumeraciones sirven para representar un grupo de constantes en el lenguaje de programación. 
+Para definir una enumeración en este lenguaje de programación, debe utilizar el módulo "puerto", como en el siguiente ejemplo:
+
+Puerto <Elemento>[
+Fuego != 1_
+Agua != 2_
+Tierra != 3_
+]
+% Imprimiría “Fuego” %
+pantalla|Elemento.1|_ 
+% Imprimiría “1” %
+pantalla|Elemento.1.Vale|_ 
+
+
 ## Bloques de código
+
+Los bloques de código son secciones del código que se agrupan para ejecutarse como una unidad. Sirven para organizar el código, para evitar confusiones en la estructura y para controlar cómo se ejecuta el código. 
+
+En Nothyp, los bloques de código se definen entre corchetes, "[" y "]", que sirven como símbolo de inicio y finalización. 
+Cada parte del código que está dentro de los corchetes inicial y final está destinada a estar bajo la misma instrucción y pertenecer al mismo bloque del código.
+
+A modo de ejemplo, así es como declaramos un "while" en Nothyp:
+
+hdmi contador <-!= 5 ejecutar[
+	pantalla|’ Total de la suma: ’|; total_
+	contador != contador ? 1
+]
