@@ -140,9 +140,6 @@ Cada parte del código que está dentro de los corchetes inicial y final está d
 A modo de ejemplo, así es como declaramos un "while" en Nothyp:
 
 hdmi contador <-!= 5 ejecutar[
-		pantalla|’ Total de la suma: ’|; total_
-		contador != contador ? 1
+	pantalla|’ Total de la suma: ’|; total_
+	contador != contador ? 1
 ]
-
-
-
