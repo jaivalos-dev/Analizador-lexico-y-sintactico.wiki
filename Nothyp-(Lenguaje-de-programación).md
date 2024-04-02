@@ -6,15 +6,158 @@ Nothyp es un nuevo lenguaje de programación, inspirado en la necesidad de ense�
 
 ## Declaración de Variables
 
-## Palabras claves### ## 
+## Palabras claves de Nothyp 
+
+### Control de flujo:
+
+* IF = UTP
+
+¡Se usará en declaraciones condicionales junto a las otras palabras reservada “ftp!, en lugar de IF se usará UTP para crear la condición.
+
+
+* Else  = FTP 
+
+Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. 
+
+
+* FOR = Procesador
+
+Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes.
+
+
+* While = HDMI
+
+Se usará HDMI para declarar un ciclo de tipo while, el cual tendrá un bloque con corchetes
+
+
+* Do while = DisplayPort
+
+Se usará DisplayPort para declarar un ciclo de tipo do while, el cual tendrá un bloque por corchetes.
+
+
+* Break = Desconectar
+
+Se usará Desconectar para declarar el break, se realiza cuando queremos para algúna condición cuando este ya este cumplida.
+
+### Valores booleanos
+
+* True = SSD
+
+Se usará el valor SSD para que se refleje como true.
+
+* False = HDD
+
+Se usará el valor de HDD para que se refleje como false.
+
+### Declaraciones de variables y funciones
+
+* Pantalla = print 
+
+Si queremos imprimir un texto o un valor.
+
+* Class = automata
+
+Si queremos crear una clase tendremos que crearla con el nombre de automata, esta se usara para definir una nueva clase definida por el usuario. 
+
+* Constructor = software
+
+Si queremos crear una clase tendremos que crearla con el nombre de software
+
+* Método = servidor
+
+Si queremos invocar un método tenderemos que hacerlo con la palabra servidor. 
+
+* Voip  =  int 
+
+Utilizamos voip = ‘valor’, para poder declarar una variable de tipo entero 
+
+* Wifi = const
+
+Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
+
+
+### Valor nulo 
+
+* None = IP
 
 ## Tipos de Datos
 
+### Tipos numéricos
+* Int = voip
+
+* Float = DNS
+
+### tipo string
+
+* Str = http
+
+### Lista de datos
+
+* List = TCP 
+
+
 ## Operadores
 
-* Asignación
-* Aritméticos
-* Igualdad y relacionales
+
+### Asignación
+
+* El Signo ‘=’ será representado de la forma  ¡= 
+
+El cual nos permite asignar un valor a una variable.
+
+
+* El Signo ‘+=’ será representado de la forma ?!= 
+
+El cual nos permite sumar un valor a la variable y le asigna el resultado a esa variable.
+
+
+* El Signo ‘-=’ será representado de la forma  ¿!= 
+
+El cual nos permite restar un valor a la variable y le asigna el resultado a esa variable.
+
+
+* Asignador ‘*=’ será representado de la forma  °!= 
+
+El cual nos permite multiplicar un valor a la variable y le asigna el resultado a esa variable.
+
+
+* Asignador ‘/=’ será representado de la forma  \!= 
+
+El cual nos permite dividir un valor a la variable y le asigna el resultado a esa variable.
+
+
+### Aritméticos
+
+* Operador  de la suma ‘+’, se representa con el signo ‘?’.
+
+
+* Operador de la resta ‘– ‘, se representa con el signo ‘¿’.
+
+
+* Operador de la multiplicación ‘*’, se representa con el carácter ‘°’.
+
+
+* Operador de la división ‘/’ se representa con el carácter ‘\’.
+
+
+
+### Igualdad y relacionales
+
+
+* El Signo de menor ‘<’, será representado de esta forma ‘<-‘.
+
+
+* El Signo de mayor ‘>’, será representado de esta forma ‘ ->’.
+
+
+* El Signo de igualdad ‘==’, será representada de esta forma ‘¡==!’.
+
+
+* El Signo de menor o igual ‘<=’, será representado de esta forma ‘<-¡=’.
+
+
+* El Signo de mayor o igual ‘>=’, será representado de esta forma ‘->=!’.
+
 
 ## Sentencias de control
 
