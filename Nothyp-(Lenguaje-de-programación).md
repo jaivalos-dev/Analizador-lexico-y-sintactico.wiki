@@ -7,7 +7,20 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 ## Lenguaje
 
 ## Alfabeto
->Abecedario
+> Abecedario
+~~~
++ A-Z
++ a-z
+~~~
+>NÚMEROS
+ ~~~
+ 0-9
+~~~
+>CARACTERES ESPECIALES
+~~~
+ () = ¿? + * ¡ ! <> | “” / \ ° ; , 
+~~~
+
 
 ## Declaración de Variables
 
