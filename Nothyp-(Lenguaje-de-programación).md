@@ -31,6 +31,15 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'davis'`, la variable `nombreVar` se inicializa con el valor `'davis'`.
 >Recuerda que en Nombre de tu Lenguaje, los nombres de las variables deben seguir ciertas reglas y convenciones, como comenzar con una letra y no contener espacios ni caracteres especiales.
 
+
+<ins>**Declaración de constantes**</ins>
+
+| Nosotros queremos declarar la constante pi la cual se utilizara la palabra clave wifi seguido de la palabras | const wifi = “wifi” |
+|--------------------------------------------------------------------------------------------------------------|---------------------|
+
+
+
+
 ## Palabras claves de Nothyp 
 
 ### Control de flujo:
