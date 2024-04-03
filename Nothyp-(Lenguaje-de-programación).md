@@ -14,24 +14,16 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 
 ### Control de flujo:
 
+|Palabra Reservada | Descripción |
+|------------|-----------|
 | UTP | la palabra reservada UTP se utiliza para definir una condicional.|
 |------------|-----------|
 | FTP | Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. |
 |------------|-----------|
-
-* Else  = FTP 
-
-Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. 
-
-
-* FOR = Procesador
-
-Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes.
-
-
-* While = HDMI
-
-Se usará HDMI para declarar un ciclo de tipo while, el cual tendrá un bloque con corchetes
+| Procesador | Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes. |
+|------------|-----------|
+| HDMI | Se usará HDMI para declarar un ciclo de tipo while, el cual tendrá un bloque con corchetes |
+|------------|-----------|
 
 
 * Do while = DisplayPort
