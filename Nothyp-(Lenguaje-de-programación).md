@@ -41,7 +41,7 @@ La palabra reservada SDD nos respresenta el valor booleano verdadero.
 
 * HDD
 
-Se usará el valor de HDD para que se refleje como false.La palabra reservada SDD nos respresenta el valor booleano verdadero.
+La palabra reservada SDD nos respresenta el valor booleano falso.
 
 ### Declaraciones de variables y funciones
 
