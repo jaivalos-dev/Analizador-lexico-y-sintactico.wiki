@@ -21,10 +21,10 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 | FTP | Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. |
 | Procesador | Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes. |
 | HDMI | Se usará HDMI para declarar un ciclo de tipo while, el cual tendrá un bloque con corchetes |
+| DisplayPort | Esta estructura ejecuta un bloque de codigo al menos una vez y luego evalúa una condicion para determinar si debe repetirse nuevamente |
 
 
-
-* Do while = DisplayPort
+Do while = DisplayPort
 
 Se usará DisplayPort para declarar un ciclo de tipo do while, el cual tendrá un bloque por corchetes.
 
