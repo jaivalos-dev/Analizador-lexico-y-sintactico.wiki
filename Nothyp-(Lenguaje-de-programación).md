@@ -20,7 +20,7 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 | UTP | la palabra reservada UTP se utiliza para definir una condicional.|
 | FTP | Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. |
 | Procesador | Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes. |
-| HDMI |  | Esta estructura ejecuta un bloque de codigo mientras una condicion especifica sea verdadera. la condicion siempre se evalúa antes de cada | 
+| HDMI |  | Esta estructura ejecuta un bloque de codigo mientras una condicion especifica sea verdadera la condicion siempre se evalúa antes de cada | 
 | DisplayPort | Esta estructura ejecuta un bloque de codigo al menos una vez y luego evalúa una condicion para determinar si debe repetirse nuevamente. |
 
 
