@@ -27,6 +27,8 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 | String           | `nombreVar ¡= 'davis'`      | Se declara una variable de tipo cadena de caracteres. |
 | Valores booleanos| `nombreVar ¡= SSD or HDD`  | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
 | Flotantes        | `nombreVar ¡= n1`           | Se declara una variable de tipo flotante. |
+| Constantes       | `const wifi = “wifi”`       | Se declarara la constante pi la cual se utilizara la palabra clave wifi seguido de palabras | 
+
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'davis'`, la variable `nombreVar` se inicializa con el valor `'davis'`.
 
