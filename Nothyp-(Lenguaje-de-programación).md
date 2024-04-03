@@ -35,13 +35,13 @@ Se usará Desconectar para declarar el break, se realiza cuando queremos para al
 
 ### Valores booleanos
 
-* True = SSD
+* SSD
 
-Se usará el valor SSD para que se refleje como true.
+La palabra reservada SDD nos respresenta el valor booleano verdadero.
 
-* False = HDD
+* HDD
 
-Se usará el valor de HDD para que se refleje como false.
+Se usará el valor de HDD para que se refleje como false.La palabra reservada SDD nos respresenta el valor booleano verdadero.
 
 ### Declaraciones de variables y funciones
 
