@@ -15,27 +15,17 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 
 ### Control de flujo:
 
-| Palabra Reservada | Descripción |
+| Palabras Reservadas | Descripción |
 |------------|-----------|
-| UTP | la palabra reservada UTP se utiliza para definir una condicional.|
-| FTP | Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. |
-| Procesador | Se usará para declarar un ciclo de tipo for, el cual tendrá un bloque con corchetes. |
-| HDMI |  | Esta estructura ejecuta un bloque de codigo mientras una condicion especifica sea verdadera la condicion siempre se evalúa antes de cada | 
+| Condicionales |
+| UTP | Se utilizara para ejecutar un bloque de codigo si una condición especifica es verdadera. la condicion se evalúa y si es verdadera, el bloque de codigo asociado se ejecuta. Si la condición es falsa, el bloque de codigo se omite o se ejecuta un bloque alternativo si se proporciona mediante la cláusula FTP.|
+| FTP | Se utiliza en conjunto con la condicional UTP para ejecutar un bloque cuando la condición de UTP es falsa. Esto significa que si la condición de UTP no se cumple, el bloque de codigo dentro de FTP se ejecutará. |
+| Ciclos |
+| Procesador | Esta estructura ejecuta un bloque de codigo para iterar sobre una secuencia de le elementos, como listas, diccionarios, etc. La variable de control toma el valor de elemento de la secuencia y se ejecuta un bloque de codigo asociado. |
+| HDMI | Esta estructura ejecuta un bloque de codigo mientras una condicion especifica sea verdadera la condicion siempre se evalúa antes de cada iteración de ciclo. Si la condicion es verdadera, el bloque de codigo asociado se ejecuta. Luego, la condicion se vuelve a evaluar. si la condicion es verdadera sigue siendo verdadera, el ciclo se continúa ejecutand, se detiene cuanda la condicion se evalúa como falsa. | 
 | DisplayPort | Esta estructura ejecuta un bloque de codigo al menos una vez y luego evalúa una condicion para determinar si debe repetirse nuevamente. |
-
-
-Do while = DisplayPort
-
-Se usará DisplayPort para declarar un ciclo de tipo do while, el cual tendrá un bloque por corchetes.
-
-
-* Break = Desconectar
-
-Se usará Desconectar para declarar el break, se realiza cuando queremos para algúna condición cuando este ya este cumplida.
-
-
-| Valores Booleanos | Descripción |
-|------------|-----------|
+| Desconectar | Se utiliza para salir de un bucle (Procesador o HDMI) antes de que se complete normalmente. |
+| Valores Booleanos | 
 | SSD| La palabra reservada SDD nos respresenta el valor booleano verdadero.|
 | HDD| La palabra reservada HDD nos respresenta el valor booleano falso. |
 
