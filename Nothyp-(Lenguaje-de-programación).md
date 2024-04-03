@@ -33,6 +33,8 @@ Definicion
 | Valores bulianos| ¡= true or false | Se inicia el nombre de la variable
 | Flotantes | DNS ¡= n1 | Se declara una variable de tipo flotante |
 
+>Declaracion de Variables Constantes
+
 ## Palabras claves de Nothyp 
 
 ### Control de flujo:
