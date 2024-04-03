@@ -33,12 +33,11 @@ Se usará DisplayPort para declarar un ciclo de tipo do while, el cual tendrá u
 
 Se usará Desconectar para declarar el break, se realiza cuando queremos para algúna condición cuando este ya este cumplida.
 
-|------------|-----------|
-| Valores Booleanos | Descripcion |
 
-| HDD |  La palabra reservada SDD nos respresenta el valor booleano falso. |
+| Valores Booleanos | Descripcion |
 | SSD |  La palabra reservada SDD nos respresenta el valor booleano verdadero. |
-|------------|-----------|
+| HDD |  La palabra reservada SDD nos respresenta el valor booleano falso. |
+
 
 
 ### Declaraciones de variables y funciones
