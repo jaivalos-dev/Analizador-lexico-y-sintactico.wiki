@@ -25,13 +25,9 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 ## Declaración de Variables
 >Declaracion de Variables Simples
 
-Definicion
-
-| Enteros | voip ¡= n1 | Se declara de una Variable de tipo entero |
-|---------|------------|-------------------------------------------|
-| String  | nombre_http ¡= ’davis’ |variable 1 se reconoce con un texto |
-| Valores bulianos| ¡= true or false | Se inicia el nombre de la variable
-| Flotantes | DNS ¡= n1 | Se declara una variable de tipo flotante |
+|Variables|Descripcion|Ejemplo|
+|-|-|-|
+Enteros|Para declarar una variable tipo entero utilizaremos "voip", para luego asignar un valor inicial la cual se utlizara el operador "¡", seguido del valor que se desea asignar|voip ¡=n1|
 
 >Declaracion de Variables Constantes
 
