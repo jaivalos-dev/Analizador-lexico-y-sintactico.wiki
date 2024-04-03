@@ -256,9 +256,7 @@ Sólo puede haber un método especial con el nombre de "software" en una clase. 
 ````
 software nombreCompleto[
 	nombre != nombreCompleto<nombre>_
-
 	apellido != nombreCompleto<apellido>_
-
 	edad != nombreCompleto<edad>_
 ]
 
