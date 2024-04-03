@@ -29,15 +29,6 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 | Flotantes        | `nombreVar ¡= n1`           | Se declara una variable de tipo flotante. |
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'davis'`, la variable `nombreVar` se inicializa con el valor `'davis'`.
->Recuerda que en Nombre de tu Lenguaje, los nombres de las variables deben seguir ciertas reglas y convenciones, como comenzar con una letra y no contener espacios ni caracteres especiales.
-
-
-<ins>**Declaración de constantes**</ins>
-
-| Nosotros queremos declarar la constante pi la cual se utilizara la palabra clave wifi seguido de la palabras | const wifi = “wifi” |
-|--------------------------------------------------------------------------------------------------------------|---------------------|
-
-
 
 
 ## Palabras claves de Nothyp 
@@ -229,40 +220,56 @@ Javier2
 Class = Automata
 
 Para declarar una clase, se utiliza la palabra reservada <span class="blue-text">Automata</span>. Ejemplo:
-
-Automata ejemplo1 [
+````
+Automata nombreCompleto <nombre texto, apellido texto, edad numero >[
 
 ]
-
+````
 * Sub clases
 
 Extends = compilador
 
 La palabra clave compilador es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
-
-Automata Animal [
+````
+Automata nombreCompleto [
  
-Automata Perro compilador Animal [
+Automata edad compilador nombreCompleto [
   ]
 ]
+````
 
 * Atributos
 
 var = ram
 
 Los atributos de un objeto se refieren a las variables que están asociadas a ese objeto y que pueden ser accesibles a través de la notación de punto.
+````
+ram != miVariable  != 5_
+````
 
 * Constructores 
 
 Constructor = software 
 
-Sólo puede haber un método especial con el nombre de "software" en una clase.
+Sólo puede haber un método especial con el nombre de "software" en una clase. Ejemplo:
+
+````
+software nombreCompleto[
+	nombre != nombreCompleto<nombre>_
+	apellido != nombreCompleto<apellido>_
+	edad != nombreCompleto<edad>_
+]
+
+````
  
 * Instancia
 
 Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave DVI
 
 new = DVI
+````
+ram person1 != DVI Persona1 |'Alice', 30|_
+````
 
 ## Alcances de variables
 
@@ -286,7 +293,6 @@ Las variables declaradas con ram dentro de una función tienen alcance de funci�
 
 var = ram
 
-
 ## Métodos, parametros
 
 * Método
@@ -294,12 +300,25 @@ var = ram
 La palabra clave servidor define al método para una clase.
 
 Function = servidor
+````
+servidor saludar[
+pantalla|’Hola! Mi nombre es: ‘|;nombreCompleto<nombre>;|’ Mi apellido es: ’|;nombreCompleto<apellido>;|’ Mi edad es: ’|; nombreCompleto<edad>
+]
+
+````
 
 * Método estático
 
 La palabra clave teclado define un método estático para una clase.
 
 Static = teclado
+````
+Automata suma [
+  // Método estático para sumar dos números
+  teclado sum |a, b|_
+    enchufe-> a ? b _
+  ]
+````
 
 * Parámetros
 
