@@ -18,15 +18,15 @@ a, b, c, ..., z
 
 
 ## Declaración de Variables
->Declaracion de Variables Simples
 
-Definicion
+Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 
-| Enteros | voip ¡= n1 | Se declara de una Variable de tipo entero |
-|---------|------------|-------------------------------------------|
-| String  | nombre_http ¡= ’davis’ |variable 1 se reconoce con un texto |
-| Valores bulianos| ¡= true or false | Se inicia el nombre de la variable
-| Flotantes | DNS ¡= n1 | Se declara una variable de tipo flotante |
+| Tipo de dato     | Ejemplo                     | Explicación                               |
+|------------------|-----------------------------|-------------------------------------------|
+| Enteros          | `nombreVar ¡= n1`           | Se declara una variable de tipo entero.   |
+| String           | `nombreVar ¡= 'davis'`      | Se declara una variable de tipo cadena de caracteres. |
+| Valores booleanos| `nombreVar ¡= SSD or HDD`  | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
+| Flotantes        | `nombreVar ¡= n1`           | Se declara una variable de tipo flotante. |
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'davis'`, la variable `nombreVar` se inicializa con el valor `'davis'`.
 
