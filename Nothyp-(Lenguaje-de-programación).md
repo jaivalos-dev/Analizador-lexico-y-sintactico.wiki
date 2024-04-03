@@ -216,12 +216,15 @@ Javier2
 ## Clases, atributos, contructores e instancias
 
 * Clases
+<style>
+.blue-text { color : blue; }
+</style>
 
 Class = Automata
 
 Para declarar una clase, se utiliza la palabra reservada Automata. Ejemplo:
 
-<span style="color:blue">**Automata**</span> ejemplo1 [
+<span style="color:blue">Automata</span> ejemplo1 [
 
 ]
 
