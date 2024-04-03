@@ -23,7 +23,7 @@ En esta wiki, encontrarás toda la información necesaria para empezar a program
 
 
 ## Declaración de Variables
->Declaracion de Variables Simples
++ <ins>**Declaracion de Variables Simples**</ins>
 
 |Variables|Descripcion|Ejemplo|
 |-|-|-|
