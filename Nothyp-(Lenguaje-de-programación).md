@@ -216,15 +216,12 @@ Javier2
 ## Clases, atributos, contructores e instancias
 
 * Clases
-<style>
-.blue-text { color : blue; }
-</style>
 
 Class = Automata
 
-Para declarar una clase, se utiliza la palabra reservada Automata. Ejemplo:
+Para declarar una clase, se utiliza la palabra reservada <span class="blue-text">Automata</span>. Ejemplo:
 
-<span style="color:blue">Automata</span> ejemplo1 [
+Automata ejemplo1 [
 
 ]
 
@@ -232,7 +229,13 @@ Para declarar una clase, se utiliza la palabra reservada Automata. Ejemplo:
 
 Extends = compilador
 
-La palabra clave compilador es usada en declaraciones de clase o expresiones de clase para crear una clase hija.
+La palabra clave compilador es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
+
+Automata Animal [
+ 
+Automata Perro compilador Animal [
+  ]
+]
 
 * Atributos
 
