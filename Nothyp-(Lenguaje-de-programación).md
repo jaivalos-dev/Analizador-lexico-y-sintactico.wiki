@@ -35,9 +35,8 @@ Se usará Desconectar para declarar el break, se realiza cuando queremos para al
 
 ### Valores booleanos
 
-
+| Valores Booleanos | Descripcion |
 | SSD |  La palabra reservada SDD nos respresenta el valor booleano verdadero. |
-
 | HDD |  La palabra reservada SDD nos respresenta el valor booleano falso. |
 |------------|-----------|
 
