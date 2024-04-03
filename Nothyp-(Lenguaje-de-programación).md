@@ -1,4 +1,8 @@
-Nothyp es un nuevo lenguaje de programación, inspirado en la necesidad de enseñar a la nueva generación a programar. 
+
+
+**Nothyp** es un lenguaje de programación diseñado para ser simple, intuitivo y potente. Con una sintaxis clara y flexible, nothyp es ideal tanto para programadores principiantes como para expertos que buscan una herramienta eficiente y fácil de usar.
+
+En esta wiki, encontrarás toda la información necesaria para empezar a programar en nothyp incluyendo referencias de funciones, ejemplos de código y mucho más. ¡Explora y descubre todo lo que puedes lograr con nothyp!
 
 ## Lenguaje
 
@@ -10,10 +14,11 @@ Nothyp es un nuevo lenguaje de programación, inspirado en la necesidad de ense�
 
 ### Control de flujo:
 
-* IF = UTP
+| UTP | la palabra reservada UTP se utiliza para definir una condicional.|
+|------------|-----------|
 
-¡Se usará en declaraciones condicionales junto a las otras palabras reservada “ftp!, en lugar de IF se usará UTP para crear la condición.
-
+| FTP | Se usara en declaraciones condicionales que estará junto a otra palabra reservada “UTP” en lugar de else se usara FTP. |
+|------------|-----------|
 
 * Else  = FTP 
 
