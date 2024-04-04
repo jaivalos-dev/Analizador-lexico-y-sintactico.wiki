@@ -42,11 +42,94 @@ El control de flujo en nothyp se refiere a las estructuras y palabras clave util
 | **Condicionales**|             |
 | `UTP`            | Se utiliza para ejecutar un bloque de código si una condición específica es verdadera. La condición se evalúa y si es verdadera, se ejecuta el bloque de código asociado. Si la condición es falsa, se omite el bloque de código o se ejecuta un bloque alternativo si se proporciona mediante la cláusula `FTP`. |
 | `FTP`            | Se utiliza en conjunto con la condicional `UTP` para ejecutar un bloque cuando la condición de `UTP` es falsa. Esto significa que si la condición de `UTP` no se cumple, se ejecutará el bloque de código dentro de `FTP`. |
+
+**Ejemplo de condicional:**
+
+$\color{gray}{n1}$ $\color{green}{numero}$<br>
+$\color{gray}{n2}$ $\color{blue}{numero}$<br>
+$\color{gray}{total}$ $\color{blue}{numero}$<br>
+$\color{orange}{encender}$ < $\color{blue}{ejemplo_utp}$ >[ <br> 
+
+
+```
+n1 numero_
+n2 numero_
+total numero_
+encender <ejemplo_utp> [
+    pantalla |‘Bienvenido’|_
+    pantalla |’Ingrese un numero mayor a 0’|_
+    enchufe -> n1_
+    pantalla |’Ingrese otro numero mayor a 0’|_
+    enchufe -> n2_
+    utp n1 ->!= 1 [
+        utp n2 ->!= 1 [
+            total != n1 ? n2_
+        ] ftp [
+            pantalla |’numero ’|; n2 ;|’ no valido’|_
+            reiniciar <ejemplo_utp>_
+        ]	
+    ] ftp [
+        pantalla |’numero ’|; n1 ;|’ no valido’|_
+        reiniciar <ejemplo_utp>_
+    ]
+]
+apagar <ejemplo_utp>
+```
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
 | **Ciclos**       |             |
 | `Procesador`     | Esta estructura ejecuta un bloque de código para iterar sobre una secuencia de elementos, como listas, diccionarios, etc. La variable de control toma el valor de un elemento de la secuencia y se ejecuta un bloque de código asociado. |
 | `HDMI`           | Esta estructura ejecuta un bloque de código mientras una condición específica sea verdadera. La condición siempre se evalúa antes de cada iteración de ciclo. Si la condición es verdadera, se ejecuta el bloque de código asociado. Luego, la condición se vuelve a evaluar. Si la condición sigue siendo verdadera, el ciclo se continúa ejecutando, se detiene cuando la condición se evalúa como falsa. |
 | `DisplayPort`    | Esta estructura ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si debe repetirse nuevamente. |
 | `Desconectar`    | Se utiliza para salir de un bucle (`Procesador` o `HDMI`) antes de que se complete normalmente. |
+
+**Ejemplo de ciclo procesador:**
+
+```ruby
+i numero_
+encender <ejemplo_procesador> [
+    pantalla |‘Bienvenido’|_
+    procesador i ¡= 0, i <-!= 10, i ?? [ 
+        pantalla |’Conteo de 0 a 10: ’|; i_
+    ]
+desconectar
+]
+apagar <ejemplo_procesador>
+```
+
+**Ejemplo de ciclo hdmi:**
+
+```html
+contador numero_
+encender <ejemplo_hdmi> [
+    pantalla |‘Bienvenido’|_
+    hdmi contador <-!= 10 [
+        pantalla |’El valor del contador es:  ’|; contador_
+        contador != contador ? 1
+    ]
+desconectar
+]
+apagar <ejemplo_hdmi>
+```
+
+**Ejemplo de ciclo procesador:**
+
+```js
+contador numero_
+encender <ejemplo_displayPort> [
+    pantalla |‘Bienvenido’|_
+    contador = 0_
+    display [
+        pantalla |’El valor del contador ahora es: ’|; contador_
+        port contador <-¡= 10
+    ]
+]
+apagar <ejemplo_displayPort>
+```
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
 | **Valores Booleanos**|          |
 | `SSD`            | Representa el valor booleano verdadero. |
 | `HDD`            | Representa el valor booleano falso. |
@@ -207,81 +290,8 @@ Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
    ```
 
 
-## Sentencias de control
 
 
-$\color{gray}{n1}$ $\color{green}{numero}$<br>
-$\color{gray}{n2}$ $\color{blue}{numero}$<br>
-$\color{gray}{total}$ $\color{blue}{numero}$<br>
-$\color{orange}{encender}$ < $\color{blue}{ejemplo_utp}$ >[ <br> 
-
-
-```
-n1 numero_
-n2 numero_
-total numero_
-encender <ejemplo_utp> [
-    pantalla |‘Bienvenido’|_
-    pantalla |’Ingrese un numero mayor a 0’|_
-    enchufe -> n1_
-    pantalla |’Ingrese otro numero mayor a 0’|_
-    enchufe -> n2_
-    utp n1 ->!= 1 [
-        utp n2 ->!= 1 [
-            total != n1 ? n2_
-        ] ftp [
-            pantalla |’numero ’|; n2 ;|’ no valido’|_
-            reiniciar <ejemplo_utp>_
-        ]	
-    ] ftp [
-        pantalla |’numero ’|; n1 ;|’ no valido’|_
-        reiniciar <ejemplo_utp>_
-    ]
-]
-apagar <ejemplo_utp>
-```
-
-
-
-## Ciclos
-
-```ruby
-i numero_
-encender <ejemplo_procesador> [
-    pantalla |‘Bienvenido’|_
-    procesador i ¡= 0, i <-!= 10, i ?? [ 
-        pantalla |’Conteo de 0 a 10: ’|; i_
-    ]
-desconectar
-]
-apagar <ejemplo_procesador>
-```
-
-```html
-contador numero_
-encender <ejemplo_hdmi> [
-    pantalla |‘Bienvenido’|_
-    hdmi contador <-!= 10 [
-        pantalla |’El valor del contador es:  ’|; contador_
-        contador != contador ? 1
-    ]
-desconectar
-]
-apagar <ejemplo_hdmi>
-```
-
-```js
-contador numero_
-encender <ejemplo_display_port> [
-    pantalla |‘Bienvenido’|_
-    contador = 0_
-    display [
-        pantalla |’El valor del contador ahora es: ’|; contador_
-        port contador <-¡= 10
-    ]
-]
-apagar <ejemplo_hdmi>
-```
 
 ## Modificadores de Acceso
 Javier2
