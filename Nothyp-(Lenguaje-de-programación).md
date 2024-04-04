@@ -209,7 +209,74 @@ Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
 
 ## Sentencias de control
 
+
+$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+```ruby
+n1 numero_
+n2 numero_
+total numero_
+encender <ejemplo_utp> [
+    pantalla |‘Bienvenido’|_
+    pantalla |’Ingrese un numero mayor a 0’|_
+    enchufe -> n1_
+    pantalla |’Ingrese otro numero mayor a 0’|_
+    enchufe -> n2_
+    utp n1 ->!= 1 [
+        utp n2 ->!= 1 [
+            total != n1 ? n2_
+        ] ftp [
+            pantalla |’numero ’|; n2 ;|’ no valido’|_
+            reiniciar <ejemplo_utp>_
+        ]	
+    ] ftp [
+        pantalla |’numero ’|; n1 ;|’ no valido’|_
+        reiniciar <ejemplo_utp>_
+    ]
+]
+apagar <ejemplo_utp>
+```
+
+
+
 ## Ciclos
+
+```ruby
+i numero_
+encender <ejemplo_procesador> [
+    pantalla |‘Bienvenido’|_
+    procesador i ¡= 0, i <-!= 10, i ?? [ 
+        pantalla |’Conteo de 0 a 10: ’|; i_
+    ]
+desconectar
+]
+apagar <ejemplo_procesador>
+```
+
+```ruby
+contador numero_
+encender <ejemplo_hdmi> [
+    pantalla |‘Bienvenido’|_
+    hdmi contador <-!= 10 [
+        pantalla |’El valor del contador es:  ’|; contador_
+        contador != contador ? 1
+    ]
+desconectar
+]
+apagar <ejemplo_hdmi>
+```
+
+```ruby
+contador numero_
+encender <ejemplo_display_port> [
+    pantalla |‘Bienvenido’|_
+    contador = 0_
+    display [
+        pantalla |’El valor del contador ahora es: ’|; contador_
+        port contador <-¡= 10
+    ]
+]
+apagar <ejemplo_hdmi>
+```
 
 ## Modificadores de Acceso
 Javier2
