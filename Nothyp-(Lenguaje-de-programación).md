@@ -24,11 +24,11 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 | Tipo de dato     | Ejemplo                     | Explicación                               |
 |------------------|-----------------------------|-------------------------------------------|
 | Enteros          | `nombreVar ¡= n1`           | Se declara una variable de tipo entero.   |
-| String           | `nombreVar ¡= 'davis'`      | Se declara una variable de tipo cadena de caracteres. |
+| String           | `nombreVar ¡= 'hola'`      | Se declara una variable de tipo cadena de caracteres. |
 | Valores booleanos| `nombreVar ¡= SSD or HDD`  | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
 | Flotantes        | `nombreVar ¡= n1`           | Se declara una variable de tipo flotante. |
 
-En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'davis'`, la variable `nombreVar` se inicializa con el valor `'davis'`.
+En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'hola'`, la variable `nombreVar` se inicializa con el valor `'hola'`.
 
 
 ## Palabras claves de Nothyp 
@@ -135,52 +135,35 @@ apagar <ejemplo_displayPort>
 | `HDD`            | Representa el valor booleano falso. |
 
 Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
-<!-- 
+
 ### Declaraciones de variables y funciones
 
-* Pantalla = print 
-
-Si queremos imprimir un texto o un valor.
-
-* Class = automata
-
-Si queremos crear una clase tendremos que crearla con el nombre de automata, esta se usara para definir una nueva clase definida por el usuario. 
-
-* Constructor = software
-
-Si queremos crear una clase tendremos que crearla con el nombre de software
-
-* Método = servidor
-
-Si queremos invocar un método tenderemos que hacerlo con la palabra servidor. 
-
-* Voip  =  int 
-
-Utilizamos voip = ‘valor’, para poder declarar una variable de tipo entero 
-
-* Wifi = const
-
-Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| `Pantalla` | Nos permite imprimir un texto o un valor. |
+| `Automata` | Si queremos crear una clase tendremos que crearla con el nombre de `automata`, esta se usara para definir una nueva clase definida por el usuario. |
+| `Software` | Si queremos crear una clase tendremos que crearla con el nombre de `software`. |
+| `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
+| `Voip` | Utilizamos la palabra Voip para declarar una variable de tipo entero. |
+| `Wifi` | Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI. |
 
 
 ### Valor nulo 
 
-* None = IP
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| IP | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
 
 ## Tipos de Datos
 
-### Tipos numéricos
-* Int = voip
-
-* Float = DNS
-
-### tipo string
-
-* Str = http
-
-### Lista de datos
-
-* List = TCP  -->
+| Tipo Númerico   | Descripción |
+|------------------|-------------|
+| `Voip` | En este tipo se incluyen los numeros enteros (0 - 9)|
+| `DNS` | En este tipo de dato se incluyen los numeros decimales (3.1416)|
+| Tipo String | Descripción |
+| `Http` | En este tipo de variable se incluyen todo el alfabeto de nuestro lenguaje. |
+| Lista de datos | | Descripción  
+| `TCP` | Usararemos TCP para declarar un lista de valores. |
 
 
 ## Operadores
