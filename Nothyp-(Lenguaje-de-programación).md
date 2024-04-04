@@ -272,7 +272,7 @@ desconectar
 apagar <ejemplo_hdmi>
 ```
 
-```css
+```js
 contador numero_
 encender <ejemplo_display_port> [
     pantalla |‘Bienvenido’|_
