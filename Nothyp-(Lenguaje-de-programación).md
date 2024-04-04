@@ -210,8 +210,6 @@ Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
 ## Sentencias de control
 
 
-
-
 $\color{gray}{n1}$ $\color{green}{numero}$<br>
 $\color{gray}{n2}$ $\color{blue}{numero}$<br>
 $\color{gray}{total}$ $\color{blue}{numero}$<br>
