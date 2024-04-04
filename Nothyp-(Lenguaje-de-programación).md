@@ -210,8 +210,15 @@ Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI.
 ## Sentencias de control
 
 
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
-```ruby
+
+
+$\color{gray}{n1}$ $\color{green}{numero}$<br>
+$\color{gray}{n2}$ $\color{blue}{numero}$<br>
+$\color{gray}{total}$ $\color{blue}{numero}$<br>
+$\color{orange}{encender}$ < $\color{blue}{ejemplo_utp}$ >[ <br> 
+
+
+```
 n1 numero_
 n2 numero_
 total numero_
