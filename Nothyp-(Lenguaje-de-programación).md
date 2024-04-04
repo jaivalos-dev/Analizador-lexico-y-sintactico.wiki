@@ -374,7 +374,7 @@ La palabra clave servidor define al método para una clase.
 Function = servidor
 ````
 servidor saludar[
-pantalla|’Hola! Mi nombre es: ‘|;nombreCompleto<nombre>;|’ Mi apellido es: ’|;nombreCompleto<apellido>;|’ Mi edad es: ’|; nombreCompleto<edad>
+pantalla|’Hola! Mi nombre es: ‘|;nombreCompleto<nombre>;|’ Mi apellido es: ’|;nombreCompleto<apellido>
 ]
 
 ````
