@@ -84,7 +84,7 @@ apagar <ejemplo_utp>
 | `DisplayPort`    | Esta estructura ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si debe repetirse nuevamente. |
 | `Desconectar`    | Se utiliza para salir de un bucle (`Procesador` o `HDMI`) antes de que se complete normalmente. |
 
-**Ejemplo de ciclo procesador:**
+**Ejemplo de ciclo `procesador`:**
 
 ```ruby
 i numero_
@@ -98,7 +98,7 @@ desconectar
 apagar <ejemplo_procesador>
 ```
 
-**Ejemplo de ciclo hdmi:**
+**Ejemplo de ciclo `hdmi`:**
 
 ```html
 contador numero_
@@ -113,7 +113,7 @@ desconectar
 apagar <ejemplo_hdmi>
 ```
 
-**Ejemplo de ciclo procesador:**
+**Ejemplo de ciclo `Displayport`:**
 
 ```js
 contador numero_
