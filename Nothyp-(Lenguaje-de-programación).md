@@ -144,15 +144,15 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 | `Automata` | Si queremos crear una clase tendremos que crearla con el nombre de `automata`, esta se usara para definir una nueva clase definida por el usuario. |
 | `Software` | Si queremos crear una clase tendremos que crearla con el nombre de `software`. |
 | `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
-| `Voip` | Utilizamos la palabra Voip para declarar una variable de tipo entero. |
-| `Wifi` | Utilizaremos la palabra wifi para declarar una constante, por ejemplo PI. |
+| `Voip` | Utilizamos la palabra `Voip` para declarar una variable de tipo entero. |
+| `Wifi` | Utilizaremos la palabra `wifi` para declarar una constante, por ejemplo PI. |
 
 
 ### Valor nulo 
 
 | Palabra Clave    | Descripción |
 |------------------|-------------|
-| IP | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
+| `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
 
 ## Tipos de Datos
 
@@ -162,8 +162,8 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 | `DNS` | En este tipo de dato se incluyen los numeros decimales (3.1416)|
 | Tipo String | Descripción |
 | `Http` | En este tipo de variable se incluyen todo el alfabeto de nuestro lenguaje. |
-| Lista de datos | | Descripción  
-| `TCP` | Usararemos TCP para declarar un lista de valores. |
+| Lista de datos |  Descripción |
+| `TCP` | Usararemos `TCP` para declarar un lista de valores. |
 
 
 ## Operadores
