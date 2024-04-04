@@ -259,7 +259,7 @@ desconectar
 apagar <ejemplo_procesador>
 ```
 
-```ruby
+```html
 contador numero_
 encender <ejemplo_hdmi> [
     pantalla |‘Bienvenido’|_
@@ -272,7 +272,7 @@ desconectar
 apagar <ejemplo_hdmi>
 ```
 
-```ruby
+```css
 contador numero_
 encender <ejemplo_display_port> [
     pantalla |‘Bienvenido’|_
