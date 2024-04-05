@@ -251,27 +251,16 @@ En nothyp, se utiliza la palabra reservada `automata` para crear plantillas para
 
 **Ejemplo**:
 
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/5736a34a-bb5d-43ec-821d-ab806f5cc429)
     
-    automata nombreCompleto <nombre texto, apellido texto, edad numero >[
-      ...
-    ]
-    
-
 ### Compilador (Subclase)
 
 En Nothyp, se utiliza la palabra reservada `compilador` en declaraciones de clase o expresiones de clase para crear una clase hija y heredar todos los metodos y caracteristicas de la clase principal.
 
 **Ejemplo**:
 
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/379b2dce-d13e-4b96-95f7-ba70ff438bec)
     
-    automata nombreCompleto [
-     
-      automata edad compilador nombreCompleto [
-         ...
-      ]
-    ]
-    
-  
 En este ejemplo, la clase `nombreCompleto` se utiliza como clase base para la clase `edad`, que extiende las características y comportamientos de la clase `nombreCompleto` mediante la palabra clave `compilador`. Esto significa que la clase `edad` hereda todos los atributos y métodos de la clase `nombreCompleto` y puede tener sus propios atributos y métodos adicionales.
 
 
@@ -280,11 +269,7 @@ En Nothyp, el constructor es un método especial con el nombre de `Software`que 
 
 **Ejemplo**:
 
-    software nombreCompleto[
-    	nombre != nombreCompleto<nombre>_
-    	apellido != nombreCompleto<apellido>_
-    	edad != nombreCompleto<edad>_
-    ]
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/af0778c9-91c0-449c-b426-dd1ad93aefa1)
 
 ### Instancias
 
@@ -292,7 +277,7 @@ En Nothyp, instanciar una clase significa crear un nuevo objeto basado en una cl
 
 **Ejemplo**:
 
-    person1 != DVI Persona1 |'Alice', 30|_
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/b782fb9f-cbee-4724-abf7-44de2dd83e52)
 
 En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `person1` y se inicializan los atributos `nombre` y `edad` con los valores `'Alice'` y `30` respectivamente. Esto crea un nuevo objeto `person1` que puede ser utilizado en el programa para representar a una persona con nombre y edad específicos.
 
