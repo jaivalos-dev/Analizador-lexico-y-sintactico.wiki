@@ -70,6 +70,7 @@ encender <ejemplo_utp> [
 ]
 apagar <ejemplo_utp>
 ```
+
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
 
 
