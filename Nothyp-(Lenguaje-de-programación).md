@@ -45,11 +45,6 @@ El control de flujo en nothyp se refiere a las estructuras y palabras clave util
 
 **Ejemplo de condicional:**
 
-$\color{gray}{n1}$ $\color{green}{numero}$<br>
-$\color{gray}{n2}$ $\color{blue}{numero}$<br>
-$\color{gray}{total}$ $\color{blue}{numero}$<br>
-$\color{orange}{encender}$ < $\color{blue}{ejemplo_utp}$ >[ <br> 
-
 
 ```
 n1 numero_
@@ -75,6 +70,8 @@ encender <ejemplo_utp> [
 ]
 apagar <ejemplo_utp>
 ```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
+
 
 | Palabra Clave    | Descripción |
 |------------------|-------------|
