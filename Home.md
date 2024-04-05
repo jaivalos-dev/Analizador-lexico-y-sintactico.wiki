@@ -17,6 +17,24 @@ a, b, c, ..., z
 ~~~
 
 
+## Bloques de código
+
+Los bloques de código son secciones del código que se agrupan para ejecutarse como una unidad. Sirven para organizar el código, para evitar confusiones en la estructura y para controlar cómo se ejecuta el código. 
+
+En Nothyp, los bloques de código se definen entre corchetes, "[" y "]", que sirven como símbolo de inicio y finalización. 
+Cada parte del código que está dentro de los corchetes inicial y final está destinada a estar bajo la misma instrucción y pertenecer al mismo bloque del código.
+
+Es importante mencionar que cada linea de codigo debe terminar con el caracter "_"
+
+A modo de ejemplo, así es como declaramos un ciclo "hdmi" en Nothyp:
+
+```
+hdmi contador <-!= 5 ejecutar[
+	pantalla|’ Total de la suma: ’|; total_
+	contador != contador ? 1_
+]
+```
+
 ## Tipos de Datos
 
 | Tipo Númerico    | Descripción                                                                | 
@@ -27,6 +45,10 @@ a, b, c, ..., z
 | Tipo String      | Descripción                                                                |
 |------------------|----------------------------------------------------------------------------|
 | `Http`           | En este tipo se incluyen cadenas de texto que pueden contener letras, números y otros caracteres especiales. |
+
+| Tipo Booleano      | Descripción                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `Disco`           | Es aquel tipo de dato que solo acepta los valores: `SSD` (verdadero) o `HDD` (falso). |
 
 | Lista de datos   | Descripción                                                                |
 |------------------|----------------------------------------------------------------------------|
@@ -48,6 +70,31 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_". 
 
 La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la variable `nombreVar ¡= 'hola'`, la variable `nombreVar` se le asigna con el valor `'hola'`.
+
+## Estructura de datos avanzada
+
+Al igual que en diferentes lenguajes, existen estructuras de datos que sirven para representar un grupo de variables en el lenguaje de programación. 
+Para definir un diccionario en este lenguaje de programación, debe utilizar la palabra reservada "TCP", como en el siguiente ejemplo:
+
+```
+TCP <NombreDiccionario>[
+    Fuego != 1_
+    Agua != 2_
+    Tierra != 3_
+]
+% Imprimir el primer elemento de la lista "Fuego" %
+pantalla|NombreDiccionario.1|_ 
+
+% Imprimir el primer valor de la primer variable "1" %
+pantalla|NombreDiccionario.1.Vale|_ 
+```
+
+### Valor nulo 
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
+
 
 
 ## Palabras claves de Nothyp 
@@ -108,14 +155,6 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 | `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
 | `Voip` | Utilizamos la palabra `Voip` para declarar una variable de tipo entero. |
 | `Wifi` | Utilizaremos la palabra `wifi` para declarar una constante, por ejemplo PI. |
-
-
-### Valor nulo 
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
-
 
 
 
@@ -377,36 +416,3 @@ pantalla|’ Hola Mundo’|_
 ```
 
 Como puedes ver en el ejemplo anterior, cada línea de código debe terminar con un guión bajo "_", y cada vez que quieras imprimir algo en la consola o en una ventana emergente, debe estar dentro de barras verticales, "|", para determinar la longitud de la frase o texto que quieres imprimir.
-
-## Enumeraciones
-
-Al igual que en diferentes lenguajes, las enumeraciones sirven para representar un grupo de constantes en el lenguaje de programación. 
-Para definir una enumeración en este lenguaje de programación, debe utilizar el módulo "puerto", como en el siguiente ejemplo:
-
-```ruby
-Puerto <Elemento>[
-Fuego != 1_
-Agua != 2_
-Tierra != 3_
-]
-% Imprimiría “Fuego” %
-pantalla|Elemento.1|_ 
-% Imprimiría “1” %
-pantalla|Elemento.1.Vale|_ 
-```
-
-## Bloques de código
-
-Los bloques de código son secciones del código que se agrupan para ejecutarse como una unidad. Sirven para organizar el código, para evitar confusiones en la estructura y para controlar cómo se ejecuta el código. 
-
-En Nothyp, los bloques de código se definen entre corchetes, "[" y "]", que sirven como símbolo de inicio y finalización. 
-Cada parte del código que está dentro de los corchetes inicial y final está destinada a estar bajo la misma instrucción y pertenecer al mismo bloque del código.
-
-A modo de ejemplo, así es como declaramos un "while" en Nothyp:
-
-```js
-hdmi contador <-!= 5 ejecutar[
-	pantalla|’ Total de la suma: ’|; total_
-	contador != contador ? 1
-]
-```
