@@ -269,7 +269,7 @@ En Nothyp, el constructor es un método especial con el nombre de `Software`que 
 
 **Ejemplo**:
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/af0778c9-91c0-449c-b426-dd1ad93aefa1)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/bc778c25-852c-4698-8139-df762374bda4)
 
 ### Instancias
 
