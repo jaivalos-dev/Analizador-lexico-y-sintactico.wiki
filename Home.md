@@ -83,18 +83,7 @@ La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, 
 Al igual que en diferentes lenguajes, existen estructuras de datos que sirven para representar un grupo de variables en el lenguaje de programación. 
 Para definir un diccionario en este lenguaje de programación, debe utilizar la palabra reservada "TCP", como en el siguiente ejemplo:
 
-```
-TCP <NombreDiccionario>[
-    Fuego != 1_
-    Agua != 2_
-    Tierra != 3_
-]
-% Imprimir el primer elemento de la lista "Fuego" %
-pantalla|NombreDiccionario.1|_ 
-
-% Imprimir el primer valor de la primer variable "1" %
-pantalla|NombreDiccionario.1.Vale|_ 
-```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/b8e0ec5b-79e0-46e5-b08b-34ba99f40fe0)
 
 
 ## Operadores
