@@ -112,12 +112,14 @@ desconectar
 ]
 apagar <ejemplo_hdmi>
 ```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
 
-**Ejemplo de ciclo `Displayport`:**
+
+**Ejemplo de ciclo `Display_port`:**
 
 ```js
 contador numero_
-encender <ejemplo_displayPort> [
+encender <ejemplo_display_port> [
     pantalla |‘Bienvenido’|_
     contador = 0_
     display [
@@ -125,8 +127,10 @@ encender <ejemplo_displayPort> [
         port contador <-¡= 10
     ]
 ]
-apagar <ejemplo_displayPort>
+apagar <ejemplo_display_port>
 ```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
+
 
 | Palabra Clave    | Descripción |
 |------------------|-------------|
@@ -277,7 +281,31 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 
 
 ## Modificadores de Acceso
-Javier2
+
+* Public
+
+Public = SistemaOP
+
+Para declarar una sentencia public, se utiliza la palabra reservada <span class="blue-text">SistemaOP</span>. Ejemplo:
+````
+automata usuario [
+    sistemaop string nombre_
+    sistemaop string apellidos_
+]
+````
+
+* Private
+
+Private = Software
+
+Para declarar una sentencia private, se utiliza la palabra reservada <span class="blue-text">Software</span>. Ejemplo:
+````
+automata usuario [
+    software string nombre_
+    software string apellidos_
+]
+````
+
 ## Clases, atributos, contructores e instancias
 
 * Clases
