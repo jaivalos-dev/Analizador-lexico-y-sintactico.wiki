@@ -281,6 +281,27 @@ En Nothyp, instanciar una clase significa crear un nuevo objeto basado en una cl
 
 En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `person1` y se inicializan los atributos `nombre` y `edad` con los valores `'Alice'` y `30` respectivamente. Esto crea un nuevo objeto `person1` que puede ser utilizado en el programa para representar a una persona con nombre y edad específicos.
 
+### Métodos
+
+En Nothyp, los métodos son funciones asociadas a una clase que pueden realizar acciones y manipular los datos de un objeto de esa clase. Los métodos se definen dentro de la definición de la clase y se utilizan para encapsular la lógica relacionada con el objeto. Cada método puede tener un nombre único y puede aceptar parámetros que se utilizan dentro del método.
+
+#### Creación de Métodos
+
+Para crear un método en Nothyp, se utiliza la palabra clave `servidor` seguida del nombre del método y los parámetros entre corchetes. Por ejemplo, para crear un método `sumar` que acepta un parámetro `numero`, se usaría la siguiente sintaxis:
+
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/999e79ed-e7c0-4696-8f61-18984a3215c3)
+
+En este ejemplo, el método `sumar` toma un parámetro `numero` y suma ese número al resultado actual almacenado en el objeto.
+
+#### Llamado de Métodos
+
+Para llamar a un método en un objeto en Nothyp, se utiliza la siguiente sintaxis:
+
+```
+NombreClase.NombreMetodo|parametro1, parametro2, ...|_
+```
+
+
 ### Ejemplo completo de automata: 
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/e4a31c72-687e-4199-a93c-7b0270cd69d5)
@@ -302,91 +323,3 @@ En resumen, el código define una clase `Sumador` que permite realizar sumas y o
 
 
 
-
-<!--
-
-### Modificadores de Acceso
-
-* Public
-
-Public = SistemaOP
-
-Para declarar una sentencia public, se utiliza la palabra reservada $\color{blue}{SistemaOP}$ Ejemplo:
-````
-automata usuario [
-    sistemaop string nombre_
-    sistemaop string apellidos_
-]
-````
-
-* Private
-
-Private = www
-
-Para declarar una sentencia private, se utiliza la palabra reservada $\color{blue}{www}$ Ejemplo:
-````
-automata usuario [
-    www string nombre_
-    www string apellidos_
-]
-````
-
-
-
-## Alcances de variables
-
-El alcance de una variable se refiere a la parte del código en la que esa variable es visible y accesible.
-
-* Variables Globales
-
-Son aquellas declaradas fuera de cualquier función o bloque. Estas variables son accesibles desde cualquier parte del código.
-
-var = ram
-
-* Variables Locales
-
-Son aquellas declaradas dentro de una función o bloque. Estas variables solo son accesibles dentro de esa función o bloque y utilizan la palabra clave que las variables locales.
-
-var = ram
-
-* Variables de Función
-
-Las variables declaradas con ram dentro de una función tienen alcance de función, lo que significa que solo son accesibles dentro de esa función.
-
-var = ram
-
-
-
-## Métodos, parametros
-
-* Método
-
-La palabra clave servidor define al método para una clase.
-
-Function = servidor
-````
-servidor saludar[
-pantalla|’Hola! Mi nombre es: ‘|;nombreCompleto<nombre>;|’ Mi apellido es: ’|;nombreCompleto<apellido>
-]
-
-````
-
-* Método estático
-
-La palabra clave teclado define un método estático para una clase.
-
-Static = teclado
-````
-Automata suma [
-  // Método estático para sumar dos números
-  teclado sum |a, b|_
-    enchufe-> a ? b _
-  ]
-````
-
-* Parámetros
-
-Los parámetros son los nombres que aparecen en la definición de una función.
-
-Nombre = modem
--->
