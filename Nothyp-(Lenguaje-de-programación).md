@@ -95,6 +95,8 @@ desconectar
 ]
 apagar <ejemplo_procesador>
 ```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
+
 
 **Ejemplo de ciclo `hdmi`:**
 
