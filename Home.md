@@ -247,14 +247,14 @@ Este ejemplo es igual al anterior, en este caso se realiza una cuenta de 0 a 10,
 
 Dentro del código del ciclo, se puede trabajar la variable contador y se aumenta según las necesidades del programa. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/b7108414-5a27-4b2c-aebe-601017ddefbe)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/61b07de0-acc0-4aba-a41c-204cdda94a11)
 
 
 **Ejemplo de ciclo `Display_port`:**
 
 Este ciclo es igual al ciclo "hdmi" con la única diferencia que en este caso nos aseguramos que el código se realice al menos una vez, en este ejemplo la cuenta sería de 0 a 10, debido a que se ejecuta una primer vez, cuando contador es igual a 0 y luego se le suma 1 en cada iteración. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/b7adf758-3b9b-4683-b3fc-06b133236d75)
 
 
 Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
