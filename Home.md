@@ -57,6 +57,8 @@ Como puedes ver en el ejemplo anterior, cada vez que quieras imprimir algo en la
 | Tipo Booleano      | Descripción                                                                |
 |------------------|----------------------------------------------------------------------------|
 | `Disco`           | Es aquel tipo de dato que solo acepta los valores: `SSD` (verdadero) o `HDD` (falso). |
+| `SSD`             | Representa el valor booleano verdadero. |
+| `HDD`             | Representa el valor booleano falso. |
 
 | Lista de datos   | Descripción                                                                |
 |------------------|----------------------------------------------------------------------------|
@@ -259,12 +261,6 @@ Este ciclo es igual al ciclo "hdmi" con la única diferencia que en este caso no
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
 
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| **Valores Booleanos**|          |
-| `SSD`            | Representa el valor booleano verdadero. |
-| `HDD`            | Representa el valor booleano falso. |
 
 Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
 
