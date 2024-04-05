@@ -265,11 +265,11 @@ En este ejemplo, la clase `nombreCompleto` se utiliza como clase base para la cl
 
 
 ### Software (Constructor)
-En Nothyp, el constructor es un método especial con el nombre de `Software`que se utiliza para inicializar objetos cuando se crean instancias de una clase. El constructor `Software` se encarga de asignar valores iniciales a los atributos de un objeto. Es importante destacar que en una misma clase solo puede haber un método especial con el nombre de `Software`.
+En Nothyp, el constructor es un método especial con el nombre de `Software`que se utiliza para inicializar objetos cuando se crean instancias de una clase. El constructor `Software` se encarga de asignar valores iniciales a los atributos de un objeto. Es importante destacar que en una misma clase solo puede haber un método especial con el nombre de `Software`, los metodos deben ir seguidos de || para los valores que estos pueden recibir.
 
 **Ejemplo**:
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/bc778c25-852c-4698-8139-df762374bda4)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/d5b00144-e43d-4d70-88c8-53c4b44fd275)
 
 ### Instancias
 
