@@ -21,12 +21,13 @@ a, b, c, ..., z
 
 Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 
-| Tipo de dato     | Ejemplo                     | Explicación                               |
-|------------------|-----------------------------|-------------------------------------------|
-| Enteros          | `nombreVar ¡= n1`           | Se declara una variable de tipo entero.   |
-| String           | `nombreVar ¡= 'hola'`      | Se declara una variable de tipo cadena de caracteres. |
-| Valores booleanos| `nombreVar ¡= SSD or HDD`  | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
-| Flotantes        | `nombreVar ¡= n1`           | Se declara una variable de tipo flotante. |
+| Tipo de dato     | Ejemplo                     | Explicación                                           |
+|------------------|-----------------------------|-------------------------------------------------------|
+| Enteros          | `nombreVar numero_`         | Se declara una variable de tipo entero.               |
+| String           | `nombreVar Http_`           | Se declara una variable de tipo cadena de caracteres. |
+| Valores booleanos| `nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
+| Flotantes        | `nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
+| Lista de datos   | `nombreLista TCP_`          | Se declara una lista de datos.                        |
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'hola'`, la variable `nombreVar` se inicializa con el valor `'hola'`.
 
@@ -99,14 +100,18 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 
 ## Tipos de Datos
 
-| Tipo Númerico   | Descripción |
-|------------------|-------------|
-| `Voip` | En este tipo se incluyen los numeros enteros (0 - 9)|
-| `DNS` | En este tipo de dato se incluyen los numeros decimales (3.1416)|
-| Tipo String | Descripción |
-| `Http` | En este tipo de variable se incluyen todo el alfabeto de nuestro lenguaje. |
-| Lista de datos |  Descripción |
-| `TCP` | Usararemos `TCP` para declarar un lista de valores. |
+| Tipo Númerico    | Descripción                                                                | 
+|------------------|----------------------------------------------------------------------------|
+| `numero`         | En este tipo se incluyen números enteros, como 0, 1, -1, 100, etc.         |
+| `DNS`            | En este tipo se incluyen números decimales, como 3.1416, 2.0, -0.5, etc.   |
+
+| Tipo String      | Descripción                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `Http`           | En este tipo se incluyen cadenas de texto que pueden contener letras, números y otros caracteres especiales. |
+
+| Lista de datos   | Descripción                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `TCP`            | Se utiliza `TCP` para declarar un lista de valores.                        |
 
 
 ## Operadores
