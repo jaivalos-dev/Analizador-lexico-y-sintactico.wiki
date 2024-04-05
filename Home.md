@@ -22,7 +22,7 @@ Los bloques de código son secciones del código que se agrupan para ejecutarse 
 En Nothyp, los bloques de código se definen entre corchetes, "[" y "]", que sirven como símbolo de inicio y finalización. 
 Cada parte del código que está dentro de los corchetes inicial y final está destinada a estar bajo la misma instrucción y pertenecer al mismo bloque del código.
 
-Es importante mencionar que cada linea de codigo debe terminar con el caracter "_"
+Es importante mencionar que cada linea de codigo debe terminar con el caracter guión bajo: "_"
 
 A modo de ejemplo, así es como declaramos un ciclo "hdmi" en Nothyp:
 
@@ -32,6 +32,16 @@ hdmi contador <-!= 5 ejecutar[
 	contador != contador ? 1_
 ]
 ```
+
+## Impresión de información a consola
+
+Imprimir 'Hello World' en Nothyp es realmente muy sencillo, como en lenguajes similares para principiantes. Para imprimir algo en la consola solo necesitas usar la función "pantalla".
+
+```
+  pantalla|’ Hola Mundo’|_
+```
+
+Como puedes ver en el ejemplo anterior, cada vez que quieras imprimir algo en la consola, debe estar dentro de barras verticales, "|", para determinar la frase o texto que quieres imprimir.
 
 ## Tipos de Datos
 
@@ -398,12 +408,3 @@ Los parámetros son los nombres que aparecen en la definición de una función.
 
 Nombre = modem
 
-## Impresión de información a consola o a una ventana emergente
-
-Imprimir 'Hello World' en Nothyp es realmente muy sencillo, como en idiomas similares para principiantes. Para imprimir algo en la consola solo necesitas usar la función "pantalla".
-
-```python
-pantalla|’ Hola Mundo’|_
-```
-
-Como puedes ver en el ejemplo anterior, cada línea de código debe terminar con un guión bajo "_", y cada vez que quieras imprimir algo en la consola o en una ventana emergente, debe estar dentro de barras verticales, "|", para determinar la longitud de la frase o texto que quieres imprimir.
