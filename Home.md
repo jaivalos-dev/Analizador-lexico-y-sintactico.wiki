@@ -299,13 +299,13 @@ automata usuario [
 
 * Private
 
-Private = Software
+Private = www
 
-Para declarar una sentencia private, se utiliza la palabra reservada $\color{blue}{Software}$ Ejemplo:
+Para declarar una sentencia private, se utiliza la palabra reservada $\color{blue}{www}$ Ejemplo:
 ````
 automata usuario [
-    software string nombre_
-    software string apellidos_
+    www string nombre_
+    www string apellidos_
 ]
 ````
 
