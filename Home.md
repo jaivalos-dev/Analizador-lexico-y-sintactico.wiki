@@ -26,12 +26,7 @@ Es importante mencionar que cada linea de codigo debe terminar con el caracter g
 
 A modo de ejemplo, así es como declaramos un ciclo "hdmi" en Nothyp:
 
-```
-hdmi contador <-!= 5 ejecutar[
-	pantalla|’ Total de la suma: ’|; total_
-	contador != contador ? 1_
-]
-```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/8ddd0676-646f-48f1-b1e0-ac1c507f0c80)
 
 ## Impresión de información a consola
 
