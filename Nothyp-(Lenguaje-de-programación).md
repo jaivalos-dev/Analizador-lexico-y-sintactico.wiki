@@ -45,32 +45,6 @@ El control de flujo en nothyp se refiere a las estructuras y palabras clave util
 
 **Ejemplo de condicional:**
 
-
-```
-n1 numero_
-n2 numero_
-total numero_
-encender <ejemplo_utp> [
-    pantalla |‘Bienvenido’|_
-    pantalla |’Ingrese un numero mayor a 0’|_
-    enchufe -> n1_
-    pantalla |’Ingrese otro numero mayor a 0’|_
-    enchufe -> n2_
-    utp n1 ->!= 1 [
-        utp n2 ->!= 1 [
-            total != n1 ? n2_
-        ] ftp [
-            pantalla |’numero ’|; n2 ;|’ no valido’|_
-            reiniciar <ejemplo_utp>_
-        ]	
-    ] ftp [
-        pantalla |’numero ’|; n1 ;|’ no valido’|_
-        reiniciar <ejemplo_utp>_
-    ]
-]
-apagar <ejemplo_utp>
-```
-
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
 
 
@@ -84,51 +58,16 @@ apagar <ejemplo_utp>
 
 **Ejemplo de ciclo `procesador`:**
 
-```ruby
-i numero_
-encender <ejemplo_procesador> [
-    pantalla |‘Bienvenido’|_
-    procesador i ¡= 0, i <-!= 10, i ?? [ 
-        pantalla |’Conteo de 0 a 10: ’|; i_
-    ]
-desconectar
-]
-apagar <ejemplo_procesador>
-```
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
 
 
 **Ejemplo de ciclo `hdmi`:**
 
-```html
-contador numero_
-encender <ejemplo_hdmi> [
-    pantalla |‘Bienvenido’|_
-    hdmi contador <-!= 10 [
-        pantalla |’El valor del contador es:  ’|; contador_
-        contador != contador ? 1
-    ]
-desconectar
-]
-apagar <ejemplo_hdmi>
-```
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
 
 
 **Ejemplo de ciclo `Display_port`:**
 
-```js
-contador numero_
-encender <ejemplo_display_port> [
-    pantalla |‘Bienvenido’|_
-    contador = 0_
-    display [
-        pantalla |’El valor del contador ahora es: ’|; contador_
-        port contador <-¡= 10
-    ]
-]
-apagar <ejemplo_display_port>
-```
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
 
 
@@ -286,7 +225,7 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 
 Public = SistemaOP
 
-Para declarar una sentencia public, se utiliza la palabra reservada <span class="blue-text">SistemaOP</span>. Ejemplo:
+Para declarar una sentencia public, se utiliza la palabra reservada $\color{blue}{SistemaOP}$ Ejemplo:
 ````
 automata usuario [
     sistemaop string nombre_
@@ -298,7 +237,7 @@ automata usuario [
 
 Private = Software
 
-Para declarar una sentencia private, se utiliza la palabra reservada <span class="blue-text">Software</span>. Ejemplo:
+Para declarar una sentencia private, se utiliza la palabra reservada $\color{blue}{Software}$ Ejemplo:
 ````
 automata usuario [
     software string nombre_
@@ -312,7 +251,7 @@ automata usuario [
 
 Class = Automata
 
-Para declarar una clase, se utiliza la palabra reservada <span class="blue-text">Automata</span>. Ejemplo:
+Para declarar una clase, se utiliza la palabra reservada $\color{blue}{Automata}$ Ejemplo:
 ````
 Automata nombreCompleto <nombre texto, apellido texto, edad numero >[
 
@@ -322,7 +261,7 @@ Automata nombreCompleto <nombre texto, apellido texto, edad numero >[
 
 Extends = compilador
 
-La palabra clave compilador es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
+La palabra clave $\color{blue}{compilador}$ es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
 ````
 Automata nombreCompleto [
  
@@ -344,7 +283,7 @@ ram != miVariable  != 5_
 
 Constructor = software 
 
-Sólo puede haber un método especial con el nombre de "software" en una clase. Ejemplo:
+Sólo puede haber un método especial con el nombre de $\color{blue}{Software}$ en una clase. Ejemplo:
 
 ````
 software nombreCompleto[
@@ -357,7 +296,7 @@ software nombreCompleto[
  
 * Instancia
 
-Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave DVI
+Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave $\color{blue}{DVI}$
 
 new = DVI
 ````
