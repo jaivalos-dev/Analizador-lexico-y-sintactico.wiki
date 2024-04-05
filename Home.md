@@ -338,7 +338,7 @@ Las variables declaradas con ram dentro de una función tienen alcance de funci�
 
 var = ram
 
--->
+
 
 ## Métodos, parametros
 
