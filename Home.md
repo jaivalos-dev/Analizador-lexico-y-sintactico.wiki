@@ -283,7 +283,7 @@ En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `per
 
 ### Ejemplo completo de automata: 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/7c4441cc-e3eb-48ee-a22a-e82eb27e597e)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/e4a31c72-687e-4199-a93c-7b0270cd69d5)
 
 
 <!--
