@@ -244,7 +244,7 @@ Inicializamos un programa con el nombre "ejemplo_utp", el ejemplo solicita al us
 
 El ejemplo muestra una cuenta de 0 a 10, el ciclo procesador necesita una variable con un valor inicial, en este caso "i", luego realiza una condición en donde se indica que la variable no puede pasar de ese valor, por ultimo se indica la iteración que lleva la variable, en este caso se utiliza ?? para definir que se suma un valor en cada iteración. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/710fc1bc-1bf5-4631-9211-a8c8dff73074)
 
 **Ejemplo de ciclo `hdmi`:**
 
@@ -252,7 +252,7 @@ Este ejemplo es igual al anterior, en este caso se realiza una cuenta de 0 a 10,
 
 Dentro del código del ciclo, se puede trabajar la variable contador y se aumenta según las necesidades del programa. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/b7108414-5a27-4b2c-aebe-601017ddefbe)
 
 
 **Ejemplo de ciclo `Display_port`:**
