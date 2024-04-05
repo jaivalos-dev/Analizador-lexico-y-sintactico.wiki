@@ -277,11 +277,16 @@ En Nothyp, instanciar una clase significa crear un nuevo objeto basado en una cl
 
 **Ejemplo**:
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/b782fb9f-cbee-4724-abf7-44de2dd83e52)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/1f6b6725-b419-480f-882c-bf6435af81c8)
 
 En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `person1` y se inicializan los atributos `nombre` y `edad` con los valores `'Alice'` y `30` respectivamente. Esto crea un nuevo objeto `person1` que puede ser utilizado en el programa para representar a una persona con nombre y edad específicos.
 
+### Ejemplo completo de automata: 
 
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/7c4441cc-e3eb-48ee-a22a-e82eb27e597e)
+
+
+<!--
 
 ### Modificadores de Acceso
 
@@ -333,6 +338,8 @@ Las variables declaradas con ram dentro de una función tienen alcance de funci�
 
 var = ram
 
+-->
+
 ## Métodos, parametros
 
 * Método
@@ -365,4 +372,4 @@ Automata suma [
 Los parámetros son los nombres que aparecen en la definición de una función.
 
 Nombre = modem
-
+-->
