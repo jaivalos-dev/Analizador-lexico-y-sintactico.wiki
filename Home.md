@@ -251,7 +251,7 @@ En nothyp, se utiliza la palabra reservada `automata` para crear plantillas para
 
 **Ejemplo**:
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/5736a34a-bb5d-43ec-821d-ab806f5cc429)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/9cd6b5e6-83d4-4910-9cb0-a8bf2c574d26)
     
 ### Compilador (Subclase)
 
@@ -284,6 +284,12 @@ En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `per
 ### Ejemplo completo de automata: 
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/e4a31c72-687e-4199-a93c-7b0270cd69d5)
+
+
+
+
+
+
 
 
 <!--
