@@ -193,9 +193,8 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
    ```
 
 
-## Palabras claves de Nothyp 
 
-### Control de flujo:
+## Control de flujo:
 
 El control de flujo en nothyp se refiere a las estructuras y palabras clave utilizadas para controlar el orden de ejecución de las instrucciones en un programa. Las principales palabras clave de control de flujo en nothyp incluyen:
 
@@ -246,19 +245,60 @@ Este ciclo es igual al ciclo "hdmi" con la única diferencia que en este caso no
 
 Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
 
-### Declaraciones de variables y funciones
+## Automata (Clase)
 
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| `Pantalla` | Nos permite imprimir un texto o un valor. |
-| `Automata` | Si queremos crear una clase tendremos que crearla con el nombre de `automata`, esta se usara para definir una nueva clase definida por el usuario. |
-| `Software` | Si queremos crear una clase tendremos que crearla con el nombre de `software`. |
-| `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
-| `Voip` | Utilizamos la palabra `Voip` para declarar una variable de tipo entero. |
-| `Wifi` | Utilizaremos la palabra `wifi` para declarar una constante, por ejemplo PI. |
+En nothyp, se utiliza la palabra reservada `automata` para crear plantillas para crear objetos. Encapsulan datos con código para trabajar en esos datos. Los automatas en Nothyp están construidos sobre prototipos pero también tienen algo de sintaxis y semántica que son únicos de los automatas.
+
+**Ejemplo**:
+
+    
+    automata nombreCompleto <nombre texto, apellido texto, edad numero >[
+      ...
+    ]
+    
+
+### Compilador (Subclase)
+
+En Nothyp, se utiliza la palabra reservada `compilador` en declaraciones de clase o expresiones de clase para crear una clase hija y heredar todos los metodos y caracteristicas de la clase principal.
+
+**Ejemplo**:
+
+    
+    automata nombreCompleto [
+     
+      automata edad compilador nombreCompleto [
+         ...
+      ]
+    ]
+    
+  
+En este ejemplo, la clase `nombreCompleto` se utiliza como clase base para la clase `edad`, que extiende las características y comportamientos de la clase `nombreCompleto` mediante la palabra clave `compilador`. Esto significa que la clase `edad` hereda todos los atributos y métodos de la clase `nombreCompleto` y puede tener sus propios atributos y métodos adicionales.
 
 
-## Modificadores de Acceso
+### Software (Constructor)
+En Nothyp, el constructor es un método especial con el nombre de `Software`que se utiliza para inicializar objetos cuando se crean instancias de una clase. El constructor `Software` se encarga de asignar valores iniciales a los atributos de un objeto. Es importante destacar que en una misma clase solo puede haber un método especial con el nombre de `Software`.
+
+**Ejemplo**:
+
+    software nombreCompleto[
+    	nombre != nombreCompleto<nombre>_
+    	apellido != nombreCompleto<apellido>_
+    	edad != nombreCompleto<edad>_
+    ]
+
+### Instancias
+
+En Nothyp, instanciar una clase significa crear un nuevo objeto basado en una clase particular. Esto implica que el nuevo objeto heredará las características y comportamientos definidos en la clase. La acción de instanciar una clase se realiza utilizando la palabra clave `DVI` seguida del nombre de la clase y los valores necesarios para inicializar el objeto.
+
+**Ejemplo**:
+
+    person1 != DVI Persona1 |'Alice', 30|_
+
+En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `person1` y se inicializan los atributos `nombre` y `edad` con los valores `'Alice'` y `30` respectivamente. Esto crea un nuevo objeto `person1` que puede ser utilizado en el programa para representar a una persona con nombre y edad específicos.
+
+
+
+### Modificadores de Acceso
 
 * Public
 
@@ -284,63 +324,7 @@ automata usuario [
 ]
 ````
 
-## Clases, atributos, contructores e instancias
 
-* Clases
-
-Class = Automata
-
-Para declarar una clase, se utiliza la palabra reservada $\color{blue}{Automata}$ Ejemplo:
-````
-Automata nombreCompleto <nombre texto, apellido texto, edad numero >[
-
-]
-````
-* Sub clases
-
-Extends = compilador
-
-La palabra clave $\color{blue}{Compilador}$ es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
-````
-Automata nombreCompleto [
- 
-Automata edad compilador nombreCompleto [
-  ]
-]
-````
-
-* Atributos
-
-var = ram
-
-Los atributos de un objeto se refieren a las variables que están asociadas a ese objeto y que pueden ser accesibles a través de la notación de punto.
-````
-ram != miVariable  != 5_
-````
-
-* Constructores 
-
-Constructor = software 
-
-Sólo puede haber un método especial con el nombre de $\color{blue}{Software}$ en una clase. Ejemplo:
-
-````
-software nombreCompleto[
-	nombre != nombreCompleto<nombre>_
-	apellido != nombreCompleto<apellido>_
-	edad != nombreCompleto<edad>_
-]
-
-````
- 
-* Instancia
-
-Se le llama instanciar una clase, crear un objeto o crear una instancia a la acción de crear un nuevo objeto basado en una clase particular. Esta acción la realizamos a través de la palabra clave $\color{blue}{DVI}$
-
-new = DVI
-````
-ram person1 != DVI Persona1 |'Alice', 30|_
-````
 
 ## Alcances de variables
 
