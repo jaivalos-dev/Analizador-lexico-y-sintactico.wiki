@@ -261,7 +261,7 @@ Automata nombreCompleto <nombre texto, apellido texto, edad numero >[
 
 Extends = compilador
 
-La palabra clave $\color{blue}{compilador}$ es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
+La palabra clave $\color{blue}{Compilador}$ es usada en declaraciones de clase o expresiones de clase para crear una clase hija. Ejmeplo:
 ````
 Automata nombreCompleto [
  
