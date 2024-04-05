@@ -32,9 +32,7 @@ A modo de ejemplo, así es como declaramos un ciclo "hdmi" en Nothyp:
 
 Imprimir 'Hello World' en Nothyp es realmente muy sencillo, como en lenguajes similares para principiantes. Para imprimir algo en la consola solo necesitas usar la función "pantalla".
 
-```
-  pantalla|’ Hola Mundo’|_
-```
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/bf72b4ac-04b0-4471-9fb4-c65b50c9f143)
 
 Como puedes ver en el ejemplo anterior, cada vez que quieras imprimir algo en la consola, debe estar dentro de barras verticales, "|", para determinar la frase o texto que quieres imprimir.
 
