@@ -17,6 +17,22 @@ a, b, c, ..., z
 ~~~
 
 
+## Tipos de Datos
+
+| Tipo Númerico    | Descripción                                                                | 
+|------------------|----------------------------------------------------------------------------|
+| `numero`         | En este tipo se incluyen números enteros, como 0, 1, -1, 100, etc.         |
+| `DNS`            | En este tipo se incluyen números decimales, como 3.1416, 2.0, -0.5, etc.   |
+
+| Tipo String      | Descripción                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `Http`           | En este tipo se incluyen cadenas de texto que pueden contener letras, números y otros caracteres especiales. |
+
+| Lista de datos   | Descripción                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `TCP`            | Se utiliza `TCP` para declarar un lista de valores.                        |
+
+
 ## Declaración de Variables
 
 Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
@@ -29,7 +45,9 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 | Flotantes        | `nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
 | Lista de datos   | `nombreLista TCP_`          | Se declara una lista de datos.                        |
 
-En cada declaración, `nombreVar` es el nombre de la variable que estás creando y `n1` es el valor inicial que le asignas. La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la declaración `nombreVar ¡= 'hola'`, la variable `nombreVar` se inicializa con el valor `'hola'`.
+En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_". 
+
+La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la variable `nombreVar ¡= 'hola'`, la variable `nombreVar` se le asigna con el valor `'hola'`.
 
 
 ## Palabras claves de Nothyp 
@@ -98,20 +116,7 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
 |------------------|-------------|
 | `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
 
-## Tipos de Datos
 
-| Tipo Númerico    | Descripción                                                                | 
-|------------------|----------------------------------------------------------------------------|
-| `numero`         | En este tipo se incluyen números enteros, como 0, 1, -1, 100, etc.         |
-| `DNS`            | En este tipo se incluyen números decimales, como 3.1416, 2.0, -0.5, etc.   |
-
-| Tipo String      | Descripción                                                                |
-|------------------|----------------------------------------------------------------------------|
-| `Http`           | En este tipo se incluyen cadenas de texto que pueden contener letras, números y otros caracteres especiales. |
-
-| Lista de datos   | Descripción                                                                |
-|------------------|----------------------------------------------------------------------------|
-| `TCP`            | Se utiliza `TCP` para declarar un lista de valores.                        |
 
 
 ## Operadores
