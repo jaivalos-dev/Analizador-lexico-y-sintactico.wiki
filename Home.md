@@ -4,7 +4,6 @@
 
 En esta wiki, encontrarás toda la información necesaria para empezar a programar en nothyp incluyendo referencias de funciones, ejemplos de código y mucho más. ¡Explora y descubre todo lo que puedes lograr con nothyp!
 
-
 ## Alfabeto
 
 Nothyp tiene un amplio abecedario, que incluye letras, números y caracteres especiales, la lista completa de los caracteres aceptados por el lenguaje es: 
@@ -15,7 +14,6 @@ a, b, c, ..., z
 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
 ( ) = ¿ ? + * ¡ ! < > | “ ” / \ ; , 
 ~~~
-
 
 ## Bloques de código
 
@@ -65,7 +63,6 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 | String           | `nombreVar Http_`           | Se declara una variable de tipo cadena de caracteres. |
 | Valores booleanos| `nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
 | Flotantes        | `nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
-| Lista de datos   | `nombreLista TCP_`          | Se declara una lista de datos.                        |
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_". 
 
@@ -88,9 +85,7 @@ pantalla|NombreDiccionario.1|_
 % Imprimir el primer valor de la primer variable "1" %
 pantalla|NombreDiccionario.1.Vale|_ 
 ```
-
 ### Valor nulo 
-
 | Palabra Clave    | Descripción |
 |------------------|-------------|
 | `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
