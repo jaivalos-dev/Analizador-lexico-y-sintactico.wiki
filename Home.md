@@ -223,6 +223,10 @@ El control de flujo en nothyp se refiere a las estructuras y palabras clave util
 
 **Ejemplo de condicional:**
 
+En este primer ejemplo, se crean 3 variables "n1", "n2", y "total" de tipo número. 
+
+Inicializamos un programa con el nombre "ejemplo_utp", el ejemplo solicita al usuario que ingrese los valores de las variables n1 y n2, luego se realizan las condicionales, en donde se valida si n1 y n2 son igual o mayores a 1, de ser así se realiza la suma de los número y se guarda en la variable total. De no ser así, el programa imprime un dato en consola en donde indica el error en los datos y vuelve a ejecutar el código con la palabra reservada "reiniciar" + "nombre_programa"
+
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
 
 
@@ -236,15 +240,22 @@ El control de flujo en nothyp se refiere a las estructuras y palabras clave util
 
 **Ejemplo de ciclo `procesador`:**
 
+El ejemplo muestra una cuenta de 0 a 10, el ciclo procesador necesita una variable con un valor inicial, en este caso "i", luego realiza una condición en donde se indica que la variable no puede pasar de ese valor, por ultimo se indica la iteración que lleva la variable, en este caso se utiliza ?? para definir que se suma un valor en cada iteración. 
+
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
 
-
 **Ejemplo de ciclo `hdmi`:**
+
+Este ejemplo es igual al anterior, en este caso se realiza una cuenta de 0 a 10, el ciclo hdmi solicita una variable de entrada, en este caso "contador" que indica que mientras la variable "contador" sea menor o igual a 10 se realizará el bloque de código que está dentro del ciclo.
+
+Dentro del código del ciclo, se puede trabajar la variable contador y se aumenta según las necesidades del programa. 
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
 
 
 **Ejemplo de ciclo `Display_port`:**
+
+Este ciclo es igual al ciclo "hdmi" con la única diferencia que en este caso nos aseguramos que el código se realice al menos una vez, en este ejemplo la cuenta sería de 0 a 10, debido a que se ejecuta una primer vez, cuando contador es igual a 0 y luego se le suma 1 en cada iteración. 
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
 
