@@ -68,6 +68,11 @@ En cada declaración, `nombreVar` es el nombre de la variable que estás creando
 
 La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la variable `nombreVar ¡= 'hola'`, la variable `nombreVar` se le asigna con el valor `'hola'`.
 
+### Valor nulo 
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
+
 ## Estructura de datos avanzada
 
 Al igual que en diferentes lenguajes, existen estructuras de datos que sirven para representar un grupo de variables en el lenguaje de programación. 
@@ -85,12 +90,6 @@ pantalla|NombreDiccionario.1|_
 % Imprimir el primer valor de la primer variable "1" %
 pantalla|NombreDiccionario.1.Vale|_ 
 ```
-### Valor nulo 
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| `IP` | Se usa para indicar la falta de un valor especifico en una variable, función o expresión. |
-
-
 
 ## Palabras claves de Nothyp 
 
