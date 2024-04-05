@@ -285,6 +285,17 @@ En este ejemplo, se crea una instancia de la clase `Persona1` con el nombre `per
 
 ![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/e4a31c72-687e-4199-a93c-7b0270cd69d5)
 
+El código proporcionado define una clase `Sumador` en Nothyp que encapsula la lógica para realizar sumas. A continuación se explica cada parte del código:
+
+1. Se define la clase `Sumador` utilizando la palabra clave `automata`.
+2. En el constructor `Software`, se inicializa el atributo `resultado` en 0 para almacenar el resultado de las sumas.
+3. Se define el método `sumar` que toma un número como parámetro y lo suma al resultado actual almacenado en `resultado`.
+4. Se define el método `obtenerResultado` que devuelve el resultado actual almacenado en `resultado`.
+5. Se crea una instancia de la clase `Sumador` llamada `sumador` utilizando la palabra clave `DVI`.
+6. Se utilizan los métodos `Sumar` para sumar los números 5, 10 y 15 al resultado almacenado en `sumador`.
+7. Finalmente, se utiliza el método `obtenerResultado` para obtener el resultado de las sumas realizadas y mostrarlo en pantalla.
+
+En resumen, el código define una clase `Sumador` que permite realizar sumas y obtener el resultado de manera sencilla en Nothyp.
 
 
 
