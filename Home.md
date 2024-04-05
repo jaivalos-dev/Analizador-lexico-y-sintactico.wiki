@@ -91,66 +91,6 @@ pantalla|NombreDiccionario.1|_
 pantalla|NombreDiccionario.1.Vale|_ 
 ```
 
-## Palabras claves de Nothyp 
-
-### Control de flujo:
-
-El control de flujo en nothyp se refiere a las estructuras y palabras clave utilizadas para controlar el orden de ejecución de las instrucciones en un programa. Las principales palabras clave de control de flujo en nothyp incluyen:
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| **Condicionales**|             |
-| `UTP`            | Se utiliza para ejecutar un bloque de código si una condición específica es verdadera. La condición se evalúa y si es verdadera, se ejecuta el bloque de código asociado. Si la condición es falsa, se omite el bloque de código o se ejecuta un bloque alternativo si se proporciona mediante la cláusula `FTP`. |
-| `FTP`            | Se utiliza en conjunto con la condicional `UTP` para ejecutar un bloque cuando la condición de `UTP` es falsa. Esto significa que si la condición de `UTP` no se cumple, se ejecutará el bloque de código dentro de `FTP`. |
-
-**Ejemplo de condicional:**
-
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
-
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| **Ciclos**       |             |
-| `Procesador`     | Esta estructura ejecuta un bloque de código para iterar sobre una secuencia de elementos, como listas, diccionarios, etc. La variable de control toma el valor de un elemento de la secuencia y se ejecuta un bloque de código asociado. |
-| `HDMI`           | Esta estructura ejecuta un bloque de código mientras una condición específica sea verdadera. La condición siempre se evalúa antes de cada iteración de ciclo. Si la condición es verdadera, se ejecuta el bloque de código asociado. Luego, la condición se vuelve a evaluar. Si la condición sigue siendo verdadera, el ciclo se continúa ejecutando, se detiene cuando la condición se evalúa como falsa. |
-| `DisplayPort`    | Esta estructura ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si debe repetirse nuevamente. |
-| `Desconectar`    | Se utiliza para salir de un bucle (`Procesador` o `HDMI`) antes de que se complete normalmente. |
-
-**Ejemplo de ciclo `procesador`:**
-
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
-
-
-**Ejemplo de ciclo `hdmi`:**
-
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
-
-
-**Ejemplo de ciclo `Display_port`:**
-
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
-
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| **Valores Booleanos**|          |
-| `SSD`            | Representa el valor booleano verdadero. |
-| `HDD`            | Representa el valor booleano falso. |
-
-Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
-
-### Declaraciones de variables y funciones
-
-| Palabra Clave    | Descripción |
-|------------------|-------------|
-| `Pantalla` | Nos permite imprimir un texto o un valor. |
-| `Automata` | Si queremos crear una clase tendremos que crearla con el nombre de `automata`, esta se usara para definir una nueva clase definida por el usuario. |
-| `Software` | Si queremos crear una clase tendremos que crearla con el nombre de `software`. |
-| `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
-| `Voip` | Utilizamos la palabra `Voip` para declarar una variable de tipo entero. |
-| `Wifi` | Utilizaremos la palabra `wifi` para declarar una constante, por ejemplo PI. |
-
-
 
 ## Operadores
 
@@ -259,7 +199,64 @@ Estas palabras clave de control de flujo son fundamentales en la programación e
    ```
 
 
+## Palabras claves de Nothyp 
 
+### Control de flujo:
+
+El control de flujo en nothyp se refiere a las estructuras y palabras clave utilizadas para controlar el orden de ejecución de las instrucciones en un programa. Las principales palabras clave de control de flujo en nothyp incluyen:
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| **Condicionales**|             |
+| `UTP`            | Se utiliza para ejecutar un bloque de código si una condición específica es verdadera. La condición se evalúa y si es verdadera, se ejecuta el bloque de código asociado. Si la condición es falsa, se omite el bloque de código o se ejecuta un bloque alternativo si se proporciona mediante la cláusula `FTP`. |
+| `FTP`            | Se utiliza en conjunto con la condicional `UTP` para ejecutar un bloque cuando la condición de `UTP` es falsa. Esto significa que si la condición de `UTP` no se cumple, se ejecutará el bloque de código dentro de `FTP`. |
+
+**Ejemplo de condicional:**
+
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
+
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| **Ciclos**       |             |
+| `Procesador`     | Esta estructura ejecuta un bloque de código para iterar sobre una secuencia de elementos, como listas, diccionarios, etc. La variable de control toma el valor de un elemento de la secuencia y se ejecuta un bloque de código asociado. |
+| `HDMI`           | Esta estructura ejecuta un bloque de código mientras una condición específica sea verdadera. La condición siempre se evalúa antes de cada iteración de ciclo. Si la condición es verdadera, se ejecuta el bloque de código asociado. Luego, la condición se vuelve a evaluar. Si la condición sigue siendo verdadera, el ciclo se continúa ejecutando, se detiene cuando la condición se evalúa como falsa. |
+| `DisplayPort`    | Esta estructura ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si debe repetirse nuevamente. |
+| `Desconectar`    | Se utiliza para salir de un bucle (`Procesador` o `HDMI`) antes de que se complete normalmente. |
+
+**Ejemplo de ciclo `procesador`:**
+
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/332510e9-8161-4745-b58e-7fac7c8298fe)
+
+
+**Ejemplo de ciclo `hdmi`:**
+
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/50c6ba61-28a1-4bc2-8452-e703fcd3d608)
+
+
+**Ejemplo de ciclo `Display_port`:**
+
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/ab38091d-8225-4e9d-b836-be86a293fb6b)
+
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| **Valores Booleanos**|          |
+| `SSD`            | Representa el valor booleano verdadero. |
+| `HDD`            | Representa el valor booleano falso. |
+
+Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
+
+### Declaraciones de variables y funciones
+
+| Palabra Clave    | Descripción |
+|------------------|-------------|
+| `Pantalla` | Nos permite imprimir un texto o un valor. |
+| `Automata` | Si queremos crear una clase tendremos que crearla con el nombre de `automata`, esta se usara para definir una nueva clase definida por el usuario. |
+| `Software` | Si queremos crear una clase tendremos que crearla con el nombre de `software`. |
+| `Servidor` | Si queremos invocar un método tenderemos que hacerlo con la palabra `servidor`. |
+| `Voip` | Utilizamos la palabra `Voip` para declarar una variable de tipo entero. |
+| `Wifi` | Utilizaremos la palabra `wifi` para declarar una constante, por ejemplo PI. |
 
 
 ## Modificadores de Acceso
