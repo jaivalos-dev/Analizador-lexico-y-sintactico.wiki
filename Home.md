@@ -40,7 +40,7 @@ Como puedes ver en el ejemplo anterior, cada vez que quieras imprimir algo en la
 
 | Tipo Númerico    | Descripción                                                                | 
 |------------------|----------------------------------------------------------------------------|
-| `numero`         | En este tipo se incluyen números enteros, como 0, 1, -1, 100, etc.         |
+| `Voip`         | En este tipo se incluyen números enteros, como 0, 1, -1, 100, etc.         |
 | `DNS`            | En este tipo se incluyen números decimales, como 3.1416, 2.0, -0.5, etc.   |
 
 | Tipo String      | Descripción                                                                |
