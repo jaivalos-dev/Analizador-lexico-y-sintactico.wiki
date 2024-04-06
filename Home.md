@@ -92,44 +92,44 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 1. Suma (`?`):
 
    ```
-   resultado ¡= 5 ? 3`
+   resultado != 5 ? 3
    ```
    Resultado: Se suma `5` y `3`, y se asigna el resultado (`8`) a `resultado`.
 
 2. Resta (`¿`):
 
    ```
-   resultado ¡= 10 ¿ 6`
+   resultado != 10 ¿ 6
    ```
    Resultado: Se resta `6` de `10`, y se asigna el resultado (`4`) a `resultado`.
 
 3. Multiplicación (`°`):
 
    ```
-   resultado ¡= 3 ° 4`
+   resultado != 3 ° 4
    ```
    Resultado: Se multiplica `3` por `4`, y se asigna el resultado (`12`) a `resultado`.
 
 4. División (`\`):
 
    ```
-   resultado ¡= 20 \ 5`
+   resultado != 20 \ 5
    ```
    Resultado: Se divide `20` entre `5`, y se asigna el resultado (`4`) a `resultado`.
 
 ### Operadores de Asignación
 
-1. Asignación (`¡=`):
+1. Asignación (`!=`):
 
    ```nothyp
-   x ¡= 5
+   x != 5
    ```
    Resultado: Se asigna el valor 5 a la variable x.
 
 2. Suma y Asignación (`?!=`):
 
    ```nothyp
-   y ¡= 10
+   y != 10
    y ?!= 5
    ```
    Resultado: Se suma 5 al valor actual de y (que es 10) y se asigna el resultado (15) a la variable y.
@@ -137,7 +137,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 3. Resta y asignación (`¿!=`):
 
    ```nothyp
-   z ¡= 20
+   z != 20
    z ¿!= 8
    ```
    Resultado: Se resta 8 al valor actual de z (que es 20) y se asigna el resultado (12) a la variable z.
@@ -145,7 +145,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 4. Multiplicación y asignación (`°!=`):
 
    ```nothyp
-   a ¡= 3
+   a != 3
    a °!= 4
    ```
    Resultado: Se multiplica el valor actual de a (que es 3) por 4 y se asigna el resultado (12) a la variable a.
@@ -153,7 +153,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 5. División y asignación (`\!=`):
 
    ```nothyp
-   b ¡= 16
+   b != 16
    b \!= 4  
    ```
    Resultado: Se divide el valor actual de b (que es 16) por 4 y se asigna el resultado (4) a la variable b.
@@ -164,13 +164,13 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 1. Menor que (`<-`):
 
    ```
-   resultado ¡= 5 <- 10`
+   resultado != 5 <- 10`
    ```
 
 2. Mayor que (`->`):
 
    ```
-   resultado ¡= 15 -> 10`
+   resultado != 15 -> 10`
    ```
 
 3. Igualdad (`¡==!`):
@@ -182,13 +182,13 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 4. Menor o igual que (`<-!=`):
 
    ```
-   resultado ¡= 10 <-!= 10`
+   resultado != 10 <-!= 10`
    ```
 
 5. Mayor o igual que (`->=!`):
 
    ```
-   resultado ¡= 20 ->=! 15`
+   resultado != 20 ->=! 15`
    ```
 
 
