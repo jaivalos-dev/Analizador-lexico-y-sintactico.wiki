@@ -164,31 +164,31 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 1. Menor que (`<-`):
 
    ```
-   resultado != 5 <- 10`
+   resultado != 5 <- 10
    ```
 
 2. Mayor que (`->`):
 
    ```
-   resultado != 15 -> 10`
+   resultado != 15 -> 10
    ```
 
 3. Igualdad (`¡==!`):
 
    ```
-   resultado != 5 ¡==! 5`
+   resultado != 5 ¡==! 5
    ```
 
 4. Menor o igual que (`<-!=`):
 
    ```
-   resultado != 10 <-!= 10`
+   resultado != 10 <-!= 10
    ```
 
 5. Mayor o igual que (`->=!`):
 
    ```
-   resultado != 20 ->=! 15`
+   resultado != 20 ->=! 15
    ```
 
 
