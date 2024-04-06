@@ -303,7 +303,8 @@ NombreClase.NombreMetodo|parametro1, parametro2, ...|_
 
 ### Ejemplo completo de automata: 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/162772083/433b9042-e86e-431a-a81c-a4eb7b5b02e9)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/162772083/cfd62481-6b24-49ad-b267-f84c411cac17)
+
 
 El código proporcionado define una clase `Sumador` en Nothyp que encapsula la lógica para realizar sumas. A continuación se explica cada parte del código:
 
