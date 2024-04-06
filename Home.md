@@ -71,7 +71,6 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 
 En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_". 
 
-La sintaxis `¡=` se utiliza para asignar un valor a una variable. Por ejemplo, en la variable `nombreVar ¡= 'hola'`, la variable `nombreVar` se le asigna con el valor `'hola'`.
 
 ### Valor nulo 
 | Palabra Clave    | Descripción |
