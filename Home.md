@@ -176,13 +176,13 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 3. Igualdad (`¡==!`):
 
    ```
-   resultado ¡= 5 ¡==! 5`
+   resultado != 5 ¡==! 5`
    ```
 
-4. Menor o igual que (`<-¡=`):
+4. Menor o igual que (`<-!=`):
 
    ```
-   resultado ¡= 10 <-¡= 10`
+   resultado ¡= 10 <-!= 10`
    ```
 
 5. Mayor o igual que (`->=!`):
