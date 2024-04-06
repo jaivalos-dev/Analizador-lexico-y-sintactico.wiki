@@ -12,7 +12,7 @@ Nothyp tiene un amplio abecedario, que incluye letras, números y caracteres esp
 A, B, C, ..., Z
 a, b, c, ..., z
 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
-( ) = ¿ ? + * ¡ ! < > | “ ” / \ ; , 
+( ) = ¿ ? + * ¡ ! < > | “ ” / \ ; , ' [ ] % -
 ~~~
 
 ## Bloques de código
