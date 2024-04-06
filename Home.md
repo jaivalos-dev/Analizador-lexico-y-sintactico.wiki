@@ -12,7 +12,7 @@ Nothyp tiene un amplio abecedario, que incluye letras, números y caracteres esp
 A, B, C, ..., Z
 a, b, c, ..., z
 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
-( ) = ¿ ? + *  ! < > | “ ” / \ ; , ' [ ] % - °
+( ) = ¿ ? + * ¡ ! < > | “ ” / \ ; , ' [ ] % - °
 ~~~
 
 ## Bloques de código
@@ -92,44 +92,44 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 1. Suma (`?`):
 
    ```
-   resultado != 5 ? 3
+   resultado ¡= 5 ? 3`
    ```
    Resultado: Se suma `5` y `3`, y se asigna el resultado (`8`) a `resultado`.
 
 2. Resta (`¿`):
 
    ```
-   resultado != 10 ¿ 6
+   resultado ¡= 10 ¿ 6`
    ```
    Resultado: Se resta `6` de `10`, y se asigna el resultado (`4`) a `resultado`.
 
 3. Multiplicación (`°`):
 
    ```
-   resultado != 3 ° 4
+   resultado ¡= 3 ° 4`
    ```
    Resultado: Se multiplica `3` por `4`, y se asigna el resultado (`12`) a `resultado`.
 
 4. División (`\`):
 
    ```
-   resultado != 20 \ 5
+   resultado ¡= 20 \ 5`
    ```
    Resultado: Se divide `20` entre `5`, y se asigna el resultado (`4`) a `resultado`.
 
 ### Operadores de Asignación
 
-1. Asignación (`!=`):
+1. Asignación (`¡=`):
 
    ```nothyp
-   x != 5
+   x ¡= 5
    ```
    Resultado: Se asigna el valor 5 a la variable x.
 
 2. Suma y Asignación (`?!=`):
 
    ```nothyp
-   y != 10
+   y ¡= 10
    y ?!= 5
    ```
    Resultado: Se suma 5 al valor actual de y (que es 10) y se asigna el resultado (15) a la variable y.
@@ -137,7 +137,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 3. Resta y asignación (`¿!=`):
 
    ```nothyp
-   z != 20
+   z ¡= 20
    z ¿!= 8
    ```
    Resultado: Se resta 8 al valor actual de z (que es 20) y se asigna el resultado (12) a la variable z.
@@ -145,7 +145,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 4. Multiplicación y asignación (`°!=`):
 
    ```nothyp
-   a != 3
+   a ¡= 3
    a °!= 4
    ```
    Resultado: Se multiplica el valor actual de a (que es 3) por 4 y se asigna el resultado (12) a la variable a.
@@ -153,7 +153,7 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 5. División y asignación (`\!=`):
 
    ```nothyp
-   b != 16
+   b ¡= 16
    b \!= 4  
    ```
    Resultado: Se divide el valor actual de b (que es 16) por 4 y se asigna el resultado (4) a la variable b.
@@ -164,31 +164,31 @@ Para definir un diccionario en este lenguaje de programación, debe utilizar la 
 1. Menor que (`<-`):
 
    ```
-   resultado != 5 <- 10`
+   resultado ¡= 5 <- 10`
    ```
 
 2. Mayor que (`->`):
 
    ```
-   resultado != 15 -> 10`
+   resultado ¡= 15 -> 10`
    ```
 
-3. Igualdad (`!==!`):
+3. Igualdad (`¡==!`):
 
    ```
-   resultado != 5 !==! 5`
+   resultado ¡= 5 ¡==! 5`
    ```
 
-4. Menor o igual que (`<-!=`):
+4. Menor o igual que (`<-¡=`):
 
    ```
-   resultado != 10 <-!= 10`
+   resultado ¡= 10 <-¡= 10`
    ```
 
 5. Mayor o igual que (`->=!`):
 
    ```
-   resultado != 20 ->=! 15`
+   resultado ¡= 20 ->=! 15`
    ```
 
 
@@ -209,7 +209,7 @@ En este primer ejemplo, se crean 3 variables "n1", "n2", y "total" de tipo núme
 
 Inicializamos un programa con el nombre "ejemplo_utp", el ejemplo solicita al usuario que ingrese los valores de las variables n1 y n2, luego se realizan las condicionales, en donde se valida si n1 y n2 son igual o mayores a 1, de ser así se realiza la suma de los número y se guarda en la variable total. De no ser así, el programa imprime un dato en consola en donde indica el error en los datos y vuelve a ejecutar el código con la palabra reservada "reiniciar" + "nombre_programa"
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/5d65d47b-430e-4255-b845-63ad51458130)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/2f9b8416-1bac-4007-981b-0291a01551b9)
 
 
 | Palabra Clave    | Descripción |
@@ -224,7 +224,7 @@ Inicializamos un programa con el nombre "ejemplo_utp", el ejemplo solicita al us
 
 El ejemplo muestra una cuenta de 0 a 10, el ciclo procesador necesita una variable con un valor inicial, en este caso "i", luego realiza una condición en donde se indica que la variable no puede pasar de ese valor, por ultimo se indica la iteración que lleva la variable, en este caso se utiliza ?? para definir que se suma un valor en cada iteración. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/710fc1bc-1bf5-4631-9211-a8c8dff73074)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/0bcfd0f3-de9c-41ca-b764-bc00cd4288de)
 
 **Ejemplo de ciclo `hdmi`:**
 
@@ -232,14 +232,14 @@ Este ejemplo es igual al anterior, en este caso se realiza una cuenta de 0 a 10,
 
 Dentro del código del ciclo, se puede trabajar la variable contador y se aumenta según las necesidades del programa. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/61b07de0-acc0-4aba-a41c-204cdda94a11)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/d1a476db-dd4b-4c7c-82eb-0bf178d4b650)
 
 
 **Ejemplo de ciclo `Display_port`:**
 
 Este ciclo es igual al ciclo "hdmi" con la única diferencia que en este caso nos aseguramos que el código se realice al menos una vez, en este ejemplo la cuenta sería de 0 a 10, debido a que se ejecuta una primer vez, cuando contador es igual a 0 y luego se le suma 1 en cada iteración. 
 
-![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/152330639/b7adf758-3b9b-4683-b3fc-06b133236d75)
+![image](https://github.com/jaivalos-dev/Analizador-lexico-y-sintactico/assets/75461051/2bf8f347-3825-4ea8-b081-437408231854)
 
 
 Estas palabras clave de control de flujo son fundamentales en la programación en nothyp y te permiten tomar decisiones y repetir acciones en función de ciertas condiciones. ¡Explora y experimenta con estas palabras clave para controlar el flujo de ejecución de tus programas en nothyp!
