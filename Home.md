@@ -64,7 +64,7 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
 
 | Tipo de dato     | Ejemplo                     | Explicación                                           |
 |------------------|-----------------------------|-------------------------------------------------------|
-| Enteros          | `nombreVar Voip`         | Se declara una variable de tipo entero.               |
+| Enteros          | `nombreVar Voip_`         | Se declara una variable de tipo entero.               |
 | String           | `nombreVar Http_`           | Se declara una variable de tipo cadena de caracteres. |
 | Valores booleanos| `nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
 | Flotantes        | `nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
