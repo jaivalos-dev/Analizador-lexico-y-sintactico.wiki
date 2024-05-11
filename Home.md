@@ -60,16 +60,16 @@ Como puedes ver en el ejemplo anterior, cada vez que quieras imprimir algo en la
 
 ## Declaración de Variables
 
-Para declarar variables en nothyp, se utiliza la siguiente sintaxis:
+Para declarar variables en nothyp, se utiliza la siguiente sintaxis, se debe colocar el carácter ~ antes del nombre de la variable:
 
 | Tipo de dato     | Ejemplo                     | Explicación                                           |
 |------------------|-----------------------------|-------------------------------------------------------|
-| Enteros          | `nombreVar Voip_`         | Se declara una variable de tipo entero.               |
-| String           | `nombreVar Http_`           | Se declara una variable de tipo cadena de caracteres. |
-| Valores booleanos| `nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
-| Flotantes        | `nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
+| Enteros          | `~nombreVar Voip_`         | Se declara una variable de tipo entero.               |
+| String           | `~nombreVar Http_`           | Se declara una variable de tipo cadena de caracteres. |
+| Valores booleanos| `~nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
+| Flotantes        | `~nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
 
-En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_". 
+En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_" y antes del nombre debe llevar el caracter "~". 
 
 
 ### Valor nulo 
