@@ -4,6 +4,8 @@
 
 En esta wiki, encontrarás toda la información necesaria para empezar a programar en nothyp incluyendo referencias de funciones, ejemplos de código y mucho más. ¡Explora y descubre todo lo que puedes lograr con nothyp!
 
+La extension de todos los archivos en el lenguaje nothyp (.nothyp).
+
 ## Alfabeto
 
 Nothyp tiene un amplio abecedario, que incluye letras, números y caracteres especiales, la lista completa de los caracteres aceptados por el lenguaje es: 
