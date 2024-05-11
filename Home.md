@@ -71,7 +71,9 @@ Para declarar variables en nothyp, se utiliza la siguiente sintaxis, se debe col
 | Valores booleanos| `~nombreVar disco_`          | Se declara una variable de tipo booleano con los valores `SSD` (verdadero) o `HDD` (falso). |
 | Flotantes        | `~nombreVar DNS_`            | Se declara una variable de tipo flotante.             |
 
-En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_" y antes del nombre debe llevar el caracter "~". 
+En cada declaración, `nombreVar` es el nombre de la variable que estás creando y la palabra siguiente es el tipo de dato para terminar siempre con un "_" y antes del nombre debe llevar el caracter "~".
+
+Todos los identificadores aceptados en Nothyp seran aceptados bajo la siguente ER: ~[a-zA-Z]+[a-zA-Z0-9_]*
 
 
 ### Valor nulo 
